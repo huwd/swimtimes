@@ -58,5 +58,5 @@ export function freshnessNotice(v: SiteVenue): HTMLElement | null {
     return el("p", { class: "notice" }, "No timetable yet for this venue.");
   }
   const since = v.lastSuccessAt ? new Date(v.lastSuccessAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: v.timeZone }) : "an unknown time";
-  return el("p", { class: "notice" }, `Last updated ${since}. Later updates haven't worked, so times may be out of date.`);
+  return el("p", { class: "notice" }, `Cached data, last updated ${since}. Check with the centre before you go.`);
 }
