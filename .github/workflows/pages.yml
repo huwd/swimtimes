@@ -1,9 +1,12 @@
 # Scrapes the timetables and publishes the site to GitHub Pages, on every
 # push to main and twice a day so the times stay current.
 #
-# Timetables aren't committed, so each run scrapes from scratch. A venue
-# whose scrape fails is published as having no data rather than blocking
-# the deploy; alerting on failures is still to do (PLAN.md).
+# Timetables aren't committed to main. Each run starts from the `data`
+# branch, which scripts/push-data.sh fills from a local scrape, and then
+# scrapes. Everyone Active refuses GitHub's runners with HTTP 403, so for
+# now the scrape fails and the site shows the data branch's sessions,
+# marked as stale with the time of their last successful scrape. A failed
+# scrape doesn't block the deploy; alerting on failures is still to do.
 
 name: Pages
 
@@ -34,6 +37,20 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
+      - name: Check out the last pushed timetables
+        uses: actions/checkout@v7.0.1
+        continue-on-error: true
+        with:
+          ref: data
+          path: .data-branch
+          persist-credentials: false
+      - name: Restore the last pushed timetables
+        run: |
+          if [ -d .data-branch/timetables ]; then
+            cp -R .data-branch/timetables .data-branch/runs data/
+          else
+            echo "No data branch yet; venues without a successful scrape will show no data."
+          fi
       - name: Scrape timetables
         run: npm run scrape
         continue-on-error: true

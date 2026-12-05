@@ -27,7 +27,17 @@ direnv allow     # or: devenv shell
 
 ## Publishing
 
-The Pages workflow in `.github/workflows/pages.yml` scrapes every venue, builds the site and publishes it to GitHub Pages. It runs on every push to `main`, at 05:17 and 15:17 UTC each day, and when started by hand from the Actions tab. A venue whose scrape fails is published with no timetable, so check the workflow's scrape step if a venue goes blank.
+The Pages workflow in `.github/workflows/pages.yml` scrapes every venue, builds the site and publishes it to GitHub Pages. It runs on every push to `main`, at 05:17 and 15:17 UTC each day, and when started by hand from the Actions tab.
+
+Everyone Active refuses requests from GitHub's servers with HTTP 403, so the workflow's own scrape fails for now. Each run first restores the timetables from the `data` branch, and when the scrape fails the site shows those sessions, marked with the time they were last scraped. To update them, scrape on your own machine and push the result, which also starts a deploy:
+
+```sh
+npm run scrape
+scripts/push-data.sh
+gh workflow run pages.yml
+```
+
+`push-data.sh` only touches the `data` branch. A venue with no data on that branch and no successful scrape is published with no timetable.
 
 Pages serves the site under `/swimtimes/`. To build for that path locally, set `SWIMTIMES_BASE=/swimtimes` before `npm run build`.
 
