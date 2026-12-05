@@ -1,0 +1,261 @@
+2026-12-07 06:00-16:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-07 06:00-16:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-07 06:00-13:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-07 06:00-10:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-07 07:05-07:50  teaching  aqua-fitness  Virtual Hydrohex Cardio  [adults]
+2026-12-07 08:05-08:50  teaching  aqua-fitness  Virtual Hydrohex Power  [adults]
+2026-12-07 09:00-11:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-07 09:00-10:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-07 10:00-10:45  main      aqua-fitness  Aqua Aerobics  [adults]
+2026-12-07 10:00-10:30  teaching  lessons       Pre School Stage 2 Swimming Lessons  [juniors]
+2026-12-07 10:30-11:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-07 10:50-11:35  main      aqua-fitness  Aqua Aerobics  [adults]
+2026-12-07 11:00-12:00  teaching  family-swim   Under 5's Fun Swimming  [under-5s]  {supervision-ratio}
+2026-12-07 12:00-16:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-07 12:00-12:30  teaching  lessons       Adult & Child (19-36mths) Swimming Lessons  [juniors]
+2026-12-07 12:00-14:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-07 12:30-13:00  teaching  lessons       Pre School Stage 2 Swimming Lessons  [juniors]
+2026-12-07 13:00-14:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-07 14:05-14:50  teaching  aqua-fitness  Virtual Hydrohex Move  [adults]
+2026-12-07 15:00-16:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-07 16:00-19:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-07 16:00-19:00  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-07 16:00-18:30  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-07 16:00-16:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-07 16:00-17:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-07 16:00-19:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-07 16:30-17:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-07 16:30-17:00  teaching  lessons       Stage 2 (7+) Swimming Lessons  [juniors]
+2026-12-07 17:00-19:00  main      lessons       Rookie Lifeguard Bronze Swimming Lessons  [juniors]
+2026-12-07 17:00-17:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-07 17:00-17:30  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-07 17:30-18:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-07 17:30-18:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-07 18:00-19:00  main      lessons       Stage 8 Swimming Lessons  [juniors]
+2026-12-07 18:30-19:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-07 18:30-19:00  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-07 19:00-22:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-07 19:00-22:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-07 19:00-21:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-07 19:30-20:15  teaching  aqua-fitness  Virtual Hydrohex Beat  [adults]
+2026-12-07 21:00-22:00  main      general-swim  Inclusive Quiet Adult Swimming  [adults, quiet, inclusive]
+2026-12-07 21:00-22:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-08 06:00-16:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-08 06:00-16:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-08 06:00-10:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-08 06:00-16:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-08 07:05-07:50  teaching  aqua-fitness  Virtual Hydrohex Move  [adults]
+2026-12-08 08:05-08:50  teaching  aqua-fitness  Virtual Hydrohex Cardio  [adults]
+2026-12-08 09:00-09:30  teaching  lessons       Adult & Child (4-18mths) Swimming Lessons  [juniors]
+2026-12-08 09:00-12:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-08 09:30-10:00  teaching  lessons       Adult & Child (19-36mths) Swimming Lessons  [juniors]
+2026-12-08 10:00-11:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-08 11:00-11:30  teaching  lessons       Pre School Stage 2 Swimming Lessons  [juniors]
+2026-12-08 11:30-12:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-08 12:00-16:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-08 12:00-13:00  teaching  family-swim   Under 5's Fun Swimming  [under-5s]  {supervision-ratio}
+2026-12-08 13:00-14:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-08 14:00-15:00  main      general-swim  Disability Swimming  [disability]  {supervision-ratio}
+2026-12-08 15:00-16:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-08 16:00-19:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-08 16:00-19:00  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-08 16:00-17:30  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-08 16:00-17:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-08 16:00-16:30  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-08 16:00-19:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-08 16:30-17:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-08 17:00-18:00  main      lessons       Rookie Lifeguard Bronze Swimming Lessons  [juniors]
+2026-12-08 17:00-17:30  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-08 17:30-18:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-08 17:30-18:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-08 18:00-19:00  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-08 18:00-18:30  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-08 18:00-18:30  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-08 18:30-19:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-08 18:30-19:00  teaching  lessons       Stage 2 (7+) Swimming Lessons  [juniors]
+2026-12-08 19:00-20:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-08 19:00-22:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-08 19:00-21:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-08 19:00-20:00  main      lessons       Stage 8 Swimming Lessons  [juniors]
+2026-12-08 19:00-20:00  main      lessons       Stage 9 and 10 Swimming Lessons  [juniors]
+2026-12-08 19:30-20:15  teaching  aqua-fitness  Good Boost Aquanatal  [women-only, pregnancy]
+2026-12-08 19:30-20:15  teaching  aqua-fitness  Virtual Hydrohex Power  [adults]
+2026-12-08 21:00-22:00  main      general-swim  Adult Swimming  [adults]
+2026-12-09 06:00-16:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-09 06:00-16:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-09 06:00-13:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-09 06:00-16:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-09 06:10-06:55  teaching  aqua-fitness  Virtual Hydrohex Power  [adults]
+2026-12-09 07:05-07:50  teaching  aqua-fitness  Virtual Hydrohex Beat  [adults]
+2026-12-09 08:05-08:50  teaching  aqua-fitness  Virtual Hydrohex Move  [adults]
+2026-12-09 09:00-09:30  teaching  lessons       Adult & Child (19-36mths) Swimming Lessons  [juniors]
+2026-12-09 09:00-12:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-09 09:30-10:00  teaching  lessons       Adult & Child (4-18mths) Swimming Lessons  [juniors]
+2026-12-09 10:00-11:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-09 11:30-12:00  teaching  lessons       Pre School Stage 2 Swimming Lessons  [juniors]
+2026-12-09 12:00-13:00  teaching  family-swim   Under 5's Fun Swimming  [under-5s]  {supervision-ratio}
+2026-12-09 13:00-14:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-09 14:00-15:00  main      general-swim  Disability Swimming  [disability]  {supervision-ratio}
+2026-12-09 15:00-16:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-09 15:00-16:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-09 16:00-19:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-09 16:00-19:00  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-09 16:00-19:00  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-09 16:00-16:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-09 16:00-16:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-09 16:00-19:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-09 16:30-17:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-09 16:30-17:00  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-09 17:00-17:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-09 17:30-18:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-09 17:30-18:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-09 18:00-18:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-09 18:00-18:30  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-09 18:30-19:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-09 18:30-19:00  teaching  lessons       Stage 2 (7+) Swimming Lessons  [juniors]
+2026-12-09 19:00-21:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-09 19:00-22:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-09 19:00-21:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-09 20:00-21:00  main      lessons       Adult Beginner - Be Water Confident  [adults]
+2026-12-09 21:00-21:30  main      lessons       Adult Improver - Be a Swimmer  [adults]
+2026-12-09 21:30-22:00  main      lessons       Adult Advanced - Be a Better Swimmer  [adults]
+2026-12-10 06:00-13:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-10 06:00-13:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-10 06:00-10:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-10 06:00-13:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-10 06:10-06:55  teaching  aqua-fitness  Virtual Hydrohex Move  [adults]
+2026-12-10 07:05-07:50  teaching  aqua-fitness  Virtual Hydrohex Cardio  [adults]
+2026-12-10 08:05-08:50  teaching  aqua-fitness  Virtual Hydrohex Beat  [adults]
+2026-12-10 09:00-12:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-10 09:30-10:00  teaching  lessons       Adult & Child (19-36mths) Swimming Lessons  [juniors]
+2026-12-10 10:00-11:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-10 11:00-11:30  teaching  lessons       Pre School Stage 2 Swimming Lessons  [juniors]
+2026-12-10 12:00-13:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-10 12:00-13:00  teaching  family-swim   Under 5's Fun Swimming  [under-5s]  {supervision-ratio}
+2026-12-10 13:05-13:50  teaching  aqua-fitness  Virtual Hydrohex Cardio  [adults]
+2026-12-10 14:05-14:50  teaching  aqua-fitness  Virtual Hydrohex Power  [adults]
+2026-12-10 15:00-16:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-10 15:00-16:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-10 15:00-16:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-10 15:00-16:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-10 15:00-16:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-10 16:00-19:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-10 16:00-19:00  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-10 16:00-16:30  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-10 16:00-16:30  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-10 16:00-19:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-10 16:30-17:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-10 16:30-17:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-10 17:00-19:00  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-10 17:00-17:30  teaching  lessons       Stage 2 (7+) Swimming Lessons  [juniors]
+2026-12-10 17:30-18:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-10 17:30-18:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-10 18:00-18:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-10 18:00-18:30  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-10 18:30-19:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-10 19:00-22:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-10 19:00-22:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-10 19:00-21:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-10 19:30-20:15  teaching  aqua-fitness  Good Boost Aquanatal  [women-only, pregnancy]
+2026-12-10 20:00-22:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-10 21:00-22:00  main      general-swim  Adult Swimming  [adults]
+2026-12-11 06:00-16:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-11 06:00-16:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-11 06:00-16:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-11 07:05-07:50  teaching  aqua-fitness  Virtual Hydrohex Power  [adults]
+2026-12-11 08:00-10:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-11 08:05-08:50  teaching  aqua-fitness  Virtual Hydrohex Move  [adults]
+2026-12-11 09:00-11:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-11 09:30-11:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-11 11:00-12:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-11 11:00-12:00  teaching  family-swim   Under 5's Fun Swimming  [under-5s]  {supervision-ratio}
+2026-12-11 12:00-12:30  teaching  lessons       Adult & Child (19-36mths) Swimming Lessons  [juniors]
+2026-12-11 12:00-14:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-11 12:30-13:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-11 13:00-13:30  teaching  lessons       Pre School Stage 2 Swimming Lessons  [juniors]
+2026-12-11 13:30-14:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-11 14:05-14:50  teaching  aqua-fitness  Virtual Hydrohex Beat  [adults]
+2026-12-11 15:00-16:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-11 15:00-16:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-11 16:00-18:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-11 16:00-18:30  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-11 16:00-18:00  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-11 16:00-16:30  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-11 16:00-16:30  teaching  lessons       Inclusive Swimming Lessons  [juniors, inclusive]
+2026-12-11 16:00-18:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-11 16:30-17:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-11 16:30-17:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-11 17:00-17:30  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-11 17:00-17:30  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-11 17:30-18:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-11 17:30-18:00  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-11 18:00-19:00  main      lessons       Rookie Lifeguard Bronze Swimming Lessons  [juniors]
+2026-12-11 18:00-18:30  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-11 18:00-19:00  main      lessons       Stage 8 Swimming Lessons  [juniors]
+2026-12-11 18:00-19:00  teaching  lessons       Water Polo Level 8 Swimming Lessons  [juniors]
+2026-12-11 18:30-19:00  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-11 18:30-19:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-11 19:00-22:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-11 19:00-22:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-11 19:00-21:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-11 19:30-20:15  teaching  aqua-fitness  Virtual Hydrohex Cardio  [adults]
+2026-12-11 21:00-22:00  main      general-swim  Adult Swimming  [adults]
+2026-12-11 21:00-22:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-12 08:00-09:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-12 08:00-09:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-12 08:00-09:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-12 08:00-09:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-12 08:30-09:00  teaching  lessons       Adult & Child (19-36mths) Swimming Lessons  [juniors]
+2026-12-12 08:30-09:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-12 08:30-12:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-12 09:00-09:30  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-12 09:00-10:30  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-12 09:00-09:30  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-12 09:30-11:00  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-12 09:30-10:00  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-12 10:00-11:30  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-12 10:00-10:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-12 10:30-11:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-12 10:30-11:00  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-12 11:00-11:30  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-12 11:00-12:00  main      lessons       Stage 9 and 10 Swimming Lessons  [juniors]
+2026-12-12 11:00-11:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-12 11:30-12:00  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-12 11:30-12:00  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-12 11:30-12:00  teaching  lessons       Stage 2 (7+) Swimming Lessons  [juniors]
+2026-12-12 12:00-16:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-12 12:00-16:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-12 12:00-15:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-12 12:00-17:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-12 15:00-16:00  main      general-swim  Disability Swimming  [disability]  {supervision-ratio}
+2026-12-13 07:00-09:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-13 07:00-09:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-13 07:00-09:00  main      general-swim  Public Swimming  {supervision-ratio}
+2026-12-13 08:30-09:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-13 08:30-09:00  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-13 08:30-11:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-13 09:00-10:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-13 09:00-09:30  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-13 09:00-09:30  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-13 09:30-10:30  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-13 09:30-10:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-13 10:00-10:30  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-13 10:00-11:00  main      lessons       Stage 8 Swimming Lessons  [juniors]
+2026-12-13 10:00-10:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-13 10:30-11:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-13 10:30-11:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-13 10:30-11:00  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-13 11:00-12:00  main      lessons       Stage 4 Swimming Lessons  [juniors]
+2026-12-13 11:00-11:30  main      lessons       Stage 5 Swimming Lessons  [juniors]
+2026-12-13 11:00-11:30  main      lessons       Stage 7 Swimming Lessons  [juniors]
+2026-12-13 11:00-11:30  teaching  lessons       Pre School Stage 1 Swimming Lessons  [juniors]
+2026-12-13 11:00-11:30  teaching  lessons       Stage 2 (7+) Swimming Lessons  [juniors]
+2026-12-13 11:30-12:00  main      lessons       Stage 3 Swimming Lessons  [juniors]
+2026-12-13 11:30-12:00  main      lessons       Stage 6 Swimming Lessons  [juniors]
+2026-12-13 11:30-12:00  teaching  lessons       Stage 1 Swimming Lessons  [juniors]
+2026-12-13 11:30-12:00  teaching  lessons       Stage 2 Swimming Lessons  [juniors]
+2026-12-13 12:00-19:00  main      lane-swim     Lane Swimming in Fast Lanes  [lane-fast]  {lane-speed}
+2026-12-13 12:00-21:00  main      lane-swim     Lane Swimming in Medium Lanes  [lane-medium]  {lane-speed}
+2026-12-13 12:00-19:00  main      lane-swim     Lane Swimming in Slow Lanes  [lane-slow]  {lane-speed}
+2026-12-13 12:00-17:00  teaching  family-swim   Family Swimming  {supervision-ratio}
+2026-12-13 17:00-21:00  main      general-swim  Public Swimming  {supervision-ratio}
