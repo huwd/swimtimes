@@ -35,8 +35,8 @@ const since = v.lastSuccessAt
     {v.address}
     {v.url && <> · <a href={v.url} rel="noopener" target="_blank">Centre website</a></>}
   </p>
-  {v.status === "stale" && <p class="notice">Not updated since {since}, because the operator's site is failing. Times may be out of date.</p>}
-  {v.status === "no-data" && <p class="notice">No timetable yet: the operator's site hasn't returned data for this venue.</p>}
+  {v.status === "stale" && <p class="notice">Last updated {since}. Later updates haven't worked, so times may be out of date.</p>}
+  {v.status === "no-data" && <p class="notice">No timetable yet for this venue.</p>}
   {v.status === "ok" && since && <p class="muted small">Updated {since}. Times are the centre's usual week; check with the centre before you go.</p>}
 
   <div class:list={["venue-layout", { "has-map": v.layout }]}>

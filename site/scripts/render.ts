@@ -55,8 +55,8 @@ export const startingLabel = (minutesUntil: number) => `in ${formatDuration(minu
 export function freshnessNotice(v: SiteVenue): HTMLElement | null {
   if (v.status === "ok") return null;
   if (v.status === "no-data") {
-    return el("p", { class: "notice" }, "No timetable yet: the operator's site hasn't returned data for this venue.");
+    return el("p", { class: "notice" }, "No timetable yet for this venue.");
   }
-  const since = v.lastSuccessAt ? new Date(v.lastSuccessAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }) : "an unknown time";
-  return el("p", { class: "notice" }, `Not updated since ${since}, because the operator's site is failing. Times may be out of date.`);
+  const since = v.lastSuccessAt ? new Date(v.lastSuccessAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: v.timeZone }) : "an unknown time";
+  return el("p", { class: "notice" }, `Last updated ${since}. Later updates haven't worked, so times may be out of date.`);
 }
