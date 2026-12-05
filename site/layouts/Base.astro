@@ -1,4 +1,5 @@
 ---
+import { withBase } from "../lib/paths.ts";
 import "../styles/global.css";
 
 interface Props {
@@ -18,10 +19,10 @@ const { title, description = "Where can you go swimming? Public swimming timetab
   <body>
     <div class="page">
       <header class="site-header">
-        <a class="brand" href="/">Swimtimes</a>
+        <a class="brand" href={withBase("/")}>Swimtimes</a>
         <nav aria-label="Main">
-          <a href="/">Go swimming</a>
-          <a href="/venues/">Venues</a>
+          <a href={withBase("/")}>Go swimming</a>
+          <a href={withBase("/venues/")}>Venues</a>
         </nav>
       </header>
       <main>

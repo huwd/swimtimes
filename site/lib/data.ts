@@ -1,3 +1,4 @@
+import { withBase } from "./paths.ts";
 import { JsonFileStore } from "../../src/adapters/store/json-file-store.ts";
 import type { VenueTimetable } from "../../src/core/schema.ts";
 import { type SiteData, toSiteData } from "../../src/core/site-data.ts";
@@ -19,4 +20,4 @@ export function loadSiteData(): Promise<SiteData> {
   return cached;
 }
 
-export const venuePath = (venueId: string): string => `/venues/${venueId}/`;
+export const venuePath = (venueId: string): string => withBase(`/venues/${venueId}/`);

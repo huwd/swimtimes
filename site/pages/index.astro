@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { withBase } from "../lib/paths.ts";
 ---
 <Base title="Swimtimes">
   <div id="go">
@@ -19,7 +20,7 @@ import Base from "../layouts/Base.astro";
     <div id="results" aria-live="polite">
       <p class="empty">Loading timetables…</p>
     </div>
-    <noscript><p class="notice">This page needs JavaScript. The <a href="/venues/">venue pages</a> work without it.</p></noscript>
+    <noscript><p class="notice">This page needs JavaScript. The <a href={withBase("/venues/")}>venue pages</a> work without it.</p></noscript>
   </div>
   <script>
     import "../scripts/go.ts";

@@ -1,5 +1,6 @@
 import { FILTERS, type FilterId, fromMinutes, localNow, toMinutes, whatsOn } from "../../src/core/query.ts";
 import type { SiteData } from "../../src/core/site-data.ts";
+import { withBase } from "../lib/paths.ts";
 import { el } from "./dom.ts";
 import { freshnessNotice, runningLabel, sessionItem, startingLabel } from "./render.ts";
 
@@ -11,7 +12,7 @@ const timeInput = root.querySelector<HTMLInputElement>("#time")!;
 const filterRow = root.querySelector<HTMLElement>("#filters")!;
 const quickRow = root.querySelector<HTMLElement>("#quick")!;
 
-const data: SiteData = await (await fetch("/data/site.json")).json();
+const data: SiteData = await (await fetch(withBase("/data/site.json"))).json();
 const zone = data.venues[0]?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone;
 
 /** State lives in the URL so any view can be bookmarked; no time means "now". */
@@ -111,7 +112,7 @@ function update() {
       el(
         "div",
         { class: "card-head" },
-        el("h2", {}, el("a", { href: `/venues/${v.id}/?date=${when.date}` }, v.name)),
+        el("h2", {}, el("a", { href: withBase(`/venues/${v.id}/?date=${when.date}`) }, v.name)),
         v.address ? el("span", { class: "muted small" }, v.address) : null,
       ),
       freshnessNotice(v),
