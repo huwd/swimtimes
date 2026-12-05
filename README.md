@@ -25,6 +25,12 @@ direnv allow     # or: devenv shell
 | `npm test` | Runs the tests |
 | `npm run check` | Type-checks, then runs the tests |
 
+## Publishing
+
+The Pages workflow in `.github/workflows/pages.yml` scrapes every venue, builds the site and publishes it to GitHub Pages. It runs on every push to `main`, at 05:17 and 15:17 UTC each day, and when started by hand from the Actions tab. A venue whose scrape fails is published with no timetable, so check the workflow's scrape step if a venue goes blank.
+
+Pages serves the site under `/swimtimes/`. To build for that path locally, set `SWIMTIMES_BASE=/swimtimes` before `npm run build`.
+
 ## Layout
 
 | Path | Contents |
@@ -35,6 +41,7 @@ direnv allow     # or: devenv shell
 | `site/` | The Astro site: pages, components, browser scripts and styles |
 | `data/venues/` | Hand-maintained venue config |
 | `fixtures/` | Saved operator responses for tests, with replay manifests |
+| `.github/` | CI, the Pages deploy and Dependabot. `actions.lock` pins every action to a commit; `gh actions-lock` updates it. |
 | `docs/adapters/` | What each operator publishes and how its adapter reads it |
 
 The readable week in `src/core/__tests__/__snapshots__/flitwick-week-2026-12-07.txt` shows the normalised output for one venue. Review it when classification or slot joining changes.
