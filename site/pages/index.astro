@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+---
+<Base title="Swimtimes">
+  <div id="go">
+    <h1>Where can I go swimming?</h1>
+    <p class="muted small">
+      Times are each centre's usual weekly timetable. Holidays and cancellations may not show, so check with the centre before you go.
+    </p>
+    <div class="controls">
+      <div class="control-row">
+        <label for="day">When</label>
+        <select id="day"></select>
+        <input id="time" type="time" step="300" aria-label="Time" />
+        <span id="quick" class="control-row"></span>
+      </div>
+      <div id="filters" class="control-row" role="group" aria-label="Show"></div>
+    </div>
+    <div id="results" aria-live="polite">
+      <p class="empty">Loading timetables…</p>
+    </div>
+    <noscript><p class="notice">This page needs JavaScript. The <a href="/venues/">venue pages</a> work without it.</p></noscript>
+  </div>
+  <script>
+    import "../scripts/go.ts";
+  </script>
+</Base>

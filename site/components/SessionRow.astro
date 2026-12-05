@@ -1,0 +1,31 @@
+---
+import type { SiteSession } from "../../src/core/site-data.ts";
+
+interface Props {
+  session: SiteSession;
+}
+const { session: s } = Astro.props;
+const BUSY = new Set(["lessons", "club", "closed"]);
+const TAG_LABELS: Record<string, string> = {
+  "women-only": "women only", "men-only": "men only", "over-50s": "50+", "over-60s": "60+",
+  "under-5s": "under 5s", "lane-slow": "slow lanes", "lane-medium": "medium lanes", "lane-fast": "fast lanes",
+};
+const money = (n: number) => `£${n.toFixed(2)}`;
+const meta = [
+  s.poolName,
+  s.adultPrice !== null ? `adult ${money(s.adultPrice)}` : null,
+  s.juniorPrice !== null ? `junior ${money(s.juniorPrice)}` : null,
+  s.supervision
+    ? `under ${s.supervision.underAge}s need an adult (${s.supervision.adultMinAge}+), up to ${s.supervision.childrenPerAdult} children each`
+    : null,
+].filter(Boolean).join(" · ");
+---
+<li class:list={["session", { busy: BUSY.has(s.activity) }]} data-activity={s.activity}>
+  <span class="time">{s.start}–{s.end}</span>
+  <span class="what">
+    <span class="name">{s.name}</span>
+    {s.tags.length > 0 && <span class="tags">{s.tags.map((t) => <span class="tag">{TAG_LABELS[t] ?? t}</span>)}</span>}
+  </span>
+  <span></span>
+  <span class="meta">{meta}{s.bookingUrl && <> · <a href={s.bookingUrl} rel="noopener" target="_blank">Book</a></>}</span>
+</li>

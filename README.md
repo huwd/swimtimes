@@ -19,6 +19,9 @@ direnv allow     # or: devenv shell
 | `npm run scrape` | Scrapes every enabled venue in `data/venues/` and writes `data/timetables/` and `data/runs/` |
 | `npm run scrape -- --replay fixtures/replay.json --now 2026-12-07T08:00:00Z` | Runs the same from saved responses, without the network |
 | `npm run scrape -- --help` | Lists all options |
+| `npm run dev` | Serves the site from `data/timetables/` with live reload |
+| `npm run build` | Builds the static site into `dist/` |
+| `npm run preview` | Serves the built site from `dist/` |
 | `npm test` | Runs the tests |
 | `npm run check` | Type-checks, then runs the tests |
 
@@ -29,6 +32,7 @@ direnv allow     # or: devenv shell
 | `src/core/` | Domain schema, ports, classification, rules and the scrape pipeline. No network or file access. |
 | `src/adapters/` | Operator adapters, HTTP clients, the JSON file store and system services |
 | `src/cli/` | Command-line entry points |
+| `site/` | The Astro site: pages, components, browser scripts and styles |
 | `data/venues/` | Hand-maintained venue config |
 | `fixtures/` | Saved operator responses for tests, with replay manifests |
 | `docs/adapters/` | What each operator publishes and how its adapter reads it |
