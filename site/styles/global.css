@@ -141,12 +141,7 @@ button[aria-pressed="true"], .chip[aria-pressed="true"] {
 
 .venue-layout.has-map { display: grid; gap: 0 20px; }
 .venue-map { margin: 12px 0; }
-@media (max-width: 759px) {
-  /* Keep the map in view while scrolling the sessions below it. */
-  .venue-map { position: sticky; top: 0; z-index: 1; background: var(--bg); padding-top: 4px; }
-  .venue-map svg { max-height: 30vh; }
-  .venue-map details { display: none; }
-}
+
 @media (min-width: 760px) {
   .venue-layout.has-map { grid-template-columns: minmax(0, 1fr) 300px; align-items: start; }
   .venue-layout.has-map .venue-map { grid-column: 2; grid-row: 1; position: sticky; top: 12px; }
@@ -167,6 +162,11 @@ button[aria-pressed="true"], .chip[aria-pressed="true"] {
 .pool-map figcaption { margin-top: 8px; }
 .pool-map-status { margin: 0; font-size: 0.9rem; min-height: 2.6em; }
 .pool-map details { margin-top: 6px; }
+@media (max-width: 759px) {
+  /* On a phone the map scrolls away with the page, so it doesn't cover the sessions. */
+  .pool-map svg { max-height: 35vh; }
+  .pool-map details { display: none; }
+}
 
 .session[data-pool-id] { cursor: default; }
 .session[data-pool-id]:hover, .session[data-pool-id]:focus-visible, .session.pool-match { background: var(--match); }
