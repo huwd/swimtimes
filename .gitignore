@@ -11,3 +11,6 @@ data/timetables/
 data/runs/
 .astro/
 dist/
+
+# Local issue notes, not shared.
+issues/
