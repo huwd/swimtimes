@@ -112,7 +112,7 @@ The labels make a good starting point for turning rules into data: each label ma
 | `0399` | Leighton Leisure and Community Centre | Timetable captured later on 5 December 2026; pools are "Main Pool" and "Teaching Pool" |
 | `0370` | Houghton Regis Leisure & Community Centre | Timetable captured later on 5 December 2026; the current centre (`0297` is the old one) |
 
-Houghton Regis uses 3 pool names: "Main Pool", "Teaching Pool" (lessons only) and "Learner Pool" (family and under-5s swims, aqua aerobics). The centre is described as having a main pool, a learner pool with a movable floor and a shallow pool for young children, so "Teaching Pool" and "Learner Pool" may be the same pool under 2 names. The venue config keeps them separate until that is confirmed.
+Houghton Regis uses 3 pool names: "Main Pool", "Teaching Pool" (lessons only) and "Learner Pool" (family and under-5s swims, aqua aerobics). The centre has 3 pools: a main pool, a teaching pool with a movable floor and a shallow water confidence pool. The venue config takes "Learner Pool" to be the confidence pool. That is inferred from the sessions held there, and not yet confirmed.
 
 ## Reliability and politeness
 

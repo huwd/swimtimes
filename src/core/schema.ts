@@ -5,15 +5,26 @@ export const LocalDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 /** Local wall-clock time, `HH:MM`. */
 export const LocalTime = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/);
 
-/** Where a fact came from. Higher in this list wins when sources disagree: manual > operator > osm > ai. */
-export const FactSource = z.enum(["manual", "operator", "osm", "ai", "unknown"]);
+/**
+ * Where a fact came from. Higher in this list wins when sources disagree: manual > dataset > operator > planning > osm > ai.
+ * `dataset` is a published, structured dataset such as Sport England's Active Places.
+ * `planning` is a planning application's drawings or statements: the design as approved, which the built pool may differ from.
+ */
+export const FactSource = z.enum(["manual", "dataset", "operator", "planning", "osm", "ai", "unknown"]);
 export type FactSource = z.infer<typeof FactSource>;
 
 export const Fact = z.object({
   value: z.unknown(),
   source: FactSource,
+  /** The source's own words, quoted, so the value can be checked. */
   evidence: z.string().optional(),
   sourceUrl: z.url().optional(),
+  /** When the source was read, `YYYY-MM-DD`. */
+  checked: LocalDate.optional(),
+  /** Anything inferred rather than stated, or caveats about the value. */
+  note: z.string().optional(),
+  /** Attribution the source's licence requires wherever the value is shown, for example "Contains Data © Sport England". */
+  attribution: z.string().optional(),
 });
 export type Fact = z.infer<typeof Fact>;
 
@@ -59,6 +70,8 @@ export const Pool = z.object({
   name: z.string(),
   /** Names the operator uses for this pool, matched case-insensitively. */
   sourceNames: z.array(z.string()).default([]),
+  /** Sport England Active Places `facilityid`, when the pool is recorded there. */
+  activePlacesId: z.number().int().optional(),
   features: z.record(z.string(), Fact).default({}),
 });
 export type Pool = z.infer<typeof Pool>;

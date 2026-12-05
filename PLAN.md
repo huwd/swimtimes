@@ -175,12 +175,17 @@ All times are stored as local wall-clock time with the venue's IANA time zone, p
 
 Every feature records where its value came from:
 
-- `operator`: read directly from structured data by `VenueDetailsSource`
-- `ai`: proposed by the `FeatureExtractor` from the operator's pages, with the quoted text and source URL kept as evidence
 - `manual`: entered by hand, for example after a visit or a call to the centre
+- `dataset`: from a published, structured dataset such as Sport England's Active Places; see [docs/sources/active-places.md](docs/sources/active-places.md)
+- `operator`: read from the operator's data or website by `VenueDetailsSource`
+- `planning`: read from a planning application's drawings or statements, which show the design as approved; see [docs/sources/planning.md](docs/sources/planning.md)
+- `osm`: read from OpenStreetMap
+- `ai`: proposed by the `FeatureExtractor` from the operator's pages, with the quoted text and source URL kept as evidence
 - `unknown`: no value yet
 
-When several sources give a value, `manual` wins over `operator`, which wins over `ai`. Hand-entered values live in a separate overrides file, so a scrape never erases them. The feature list is open: new keys can be added without a schema version change, but each known key has a fixed type.
+Each fact can also keep the source's own words, the date it was checked, a note on anything inferred, and the attribution its licence requires.
+
+When several sources give a value, they rank in the order above, from `manual` down to `ai`. A lower-ranked value can still be kept when it is more precise, with a note saying why. Hand-entered values live in a separate overrides file, so a scrape never erases them. The feature list is open: new keys can be added without a schema version change, but each known key has a fixed type. Hand-entered values live in a separate overrides file, so a scrape never erases them. The feature list is open: new keys can be added without a schema version change, but each known key has a fixed type.
 
 ### Getting venue and pool details
 

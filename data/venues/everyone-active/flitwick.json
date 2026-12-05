@@ -3,13 +3,281 @@
   "name": "Flitwick Leisure Centre",
   "operator": "everyone-active",
   "adapter": "everyone-active",
-  "adapterConfig": { "siteId": "0295" },
+  "adapterConfig": {
+    "siteId": "0295"
+  },
   "address": "Steppingley Road, Flitwick, Bedford, MK45 1TH",
-  "location": { "lat": 52.009438528336, "lon": -0.50813472911378 },
+  "location": {
+    "lat": 52.009438528336,
+    "lon": -0.50813472911378
+  },
   "timeZone": "Europe/London",
   "url": "https://www.everyoneactive.com/centre/flitwick-leisure-centre/",
   "pools": [
-    { "id": "main", "name": "Main pool", "sourceNames": ["Main Pool"] },
-    { "id": "teaching", "name": "Teaching pool", "sourceNames": ["Teaching Pool"] }
-  ]
+    {
+      "id": "main",
+      "name": "Main pool",
+      "sourceNames": [
+        "Main Pool"
+      ],
+      "features": {
+        "lengthM": {
+          "value": 25,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011389 (Main/General): length = 25",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011389&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Everyone Active's website agrees: “There’s a 25-metre, eight lane main pool and a smaller teaching pool”"
+        },
+        "swimmingLanes": {
+          "value": 8,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011389 (Main/General): lanes = 8",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011389&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Everyone Active's website agrees: “There’s a 25-metre, eight lane main pool and a smaller teaching pool”"
+        },
+        "widthM": {
+          "value": 17,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011389 (Main/General): width = 17",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011389&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "minDepthM": {
+          "value": 1,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011389 (Main/General): minimumdepth = 1",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011389&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "maxDepthM": {
+          "value": 1.8,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011389 (Main/General): maximumdepth = 1.8",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011389&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "movableFloor": {
+          "value": false,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011389 (Main/General): movablefloor = No",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011389&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "accessibleEntry": {
+          "value": true,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011389 (Main/General): accessiblepoolentrysystem = Yes",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011389&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "laneAxisBearingDeg": {
+          "value": 38,
+          "source": "planning",
+          "evidence": "CB/14/01967/REG3, drawing 20227 G2-GA-001 rev G, Ground Floor Plan, approved 30 July 2014: lane lines drawn along the building's long axis",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Inferred: the scanned plan has no legible north arrow. The main pool's lanes run along the building's long axis, and The OpenStreetMap building (way 339587522, about 103 m by 46 m) has its long walls at a bearing of 38°. Which end of the building the pool hall is at hasn't been checked. Lanes run north-east to south-west."
+        },
+        "position": {
+          "value": "at the end of the building away from the sports hall, with spectator seating along one long side",
+          "source": "planning",
+          "evidence": "CB/14/01967/REG3, drawing 20227 G2-GA-001 rev G, Ground Floor Plan, approved 30 July 2014: main pool drawn at the end of the building, beyond the learner pool, with “Spectator Seating” along its side",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        }
+      },
+      "activePlacesId": 30011389
+    },
+    {
+      "id": "teaching",
+      "name": "Teaching pool",
+      "sourceNames": [
+        "Teaching Pool"
+      ],
+      "features": {
+        "lengthM": {
+          "value": 13,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011390 (Learner/Teaching/Training): length = 13",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011390&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "The approved plan agrees: “Learner Pool (13 x 8m)”."
+        },
+        "widthM": {
+          "value": 8,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011390 (Learner/Teaching/Training): width = 8",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011390&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "minDepthM": {
+          "value": 0.89,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011390 (Learner/Teaching/Training): minimumdepth = 0.89",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011390&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "maxDepthM": {
+          "value": 1.8,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011390 (Learner/Teaching/Training): maximumdepth = 1.8",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011390&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "movableFloor": {
+          "value": true,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011390 (Learner/Teaching/Training): movablefloor = Yes",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011390&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "accessibleEntry": {
+          "value": false,
+          "source": "dataset",
+          "evidence": "Active Places facility 30011390 (Learner/Teaching/Training): accessiblepoolentrysystem = No",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D30011390&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "longAxisBearingDeg": {
+          "value": 128,
+          "source": "planning",
+          "evidence": "CB/14/01967/REG3, drawing 20227 G2-GA-001 rev G, Ground Floor Plan, approved 30 July 2014: learner pool's 13 m side drawn across the building",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Inferred: the scanned plan has no legible north arrow. The main pool's lanes run along the building's long axis, and The OpenStreetMap building (way 339587522, about 103 m by 46 m) has its long walls at a bearing of 38°. Which end of the building the pool hall is at hasn't been checked."
+        },
+        "position": {
+          "value": "between the main pool and the changing village, beside the café",
+          "source": "planning",
+          "evidence": "CB/14/01967/REG3, drawing 20227 G2-GA-001 rev G, Ground Floor Plan, approved 30 July 2014: learner pool drawn next to the main pool, with the café on one side",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        }
+      },
+      "activePlacesId": 30011390
+    },
+    {
+      "id": "confidence",
+      "name": "Confidence water",
+      "sourceNames": [],
+      "features": {
+        "exists": {
+          "value": true,
+          "source": "planning",
+          "evidence": "CB/14/01967/REG3, drawing 20227 G2-GA-001 rev G, Ground Floor Plan, approved 30 July 2014: “Confidence Water” drawn next to the learner pool, with “bubble feature”, “spray features”, “geyser feature” and “Seating”",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Planned in 2014, but neither Everyone Active's website nor Active Places mentions it, so it may not have been built or may not be in use. Check on a visit."
+        },
+        "features": {
+          "value": [
+            "bubble",
+            "spray",
+            "geyser",
+            "seating"
+          ],
+          "source": "planning",
+          "evidence": "CB/14/01967/REG3, drawing 20227 G2-GA-001 rev G, Ground Floor Plan, approved 30 July 2014: “bubble feature”, “spray features”, “geyser feature”, “Seating”",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        },
+        "position": {
+          "value": "beside the learner pool, between it and the poolside showers",
+          "source": "planning",
+          "evidence": "CB/14/01967/REG3, drawing 20227 G2-GA-001 rev G, Ground Floor Plan, approved 30 July 2014: confidence water drawn alongside the learner pool",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        }
+      }
+    }
+  ],
+  "facilities": {
+    "poolHoist": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Hoist/ pod to support access into pool",
+      "sourceUrl": "https://www.everyoneactive.com/centre/flitwick-leisure-centre/",
+      "checked": "2026-12-05",
+      "note": "AccessAble adds: “There is a hoist for wheelchair users to access the water. The hoist is manual.”"
+    },
+    "accessibleChanging": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Accessible unisex changing facilities",
+      "sourceUrl": "https://www.everyoneactive.com/centre/flitwick-leisure-centre/",
+      "checked": "2026-12-05"
+    },
+    "changingBedWithHoist": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Changing facility with hoist and changing bed",
+      "sourceUrl": "https://www.everyoneactive.com/centre/flitwick-leisure-centre/",
+      "checked": "2026-12-05"
+    },
+    "liftToAllFloors": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Lift access to all floors",
+      "sourceUrl": "https://www.everyoneactive.com/centre/flitwick-leisure-centre/",
+      "checked": "2026-12-05"
+    },
+    "poolLevelAccessFromChanging": {
+      "value": true,
+      "source": "dataset",
+      "evidence": "There is level access from the changing area to the swimming pool.",
+      "sourceUrl": "https://www.accessable.co.uk/central-bedfordshire-council/access-guides/flitwick-leisure-centre",
+      "checked": "2026-12-05"
+    },
+    "poolRampedEntry": {
+      "value": false,
+      "source": "dataset",
+      "evidence": "There is not a ramped entrance into the water.",
+      "sourceUrl": "https://www.accessable.co.uk/central-bedfordshire-council/access-guides/flitwick-leisure-centre",
+      "checked": "2026-12-05"
+    },
+    "poolWetSideChair": {
+      "value": true,
+      "source": "dataset",
+      "evidence": "There is a wet side chair available.",
+      "sourceUrl": "https://www.accessable.co.uk/central-bedfordshire-council/access-guides/flitwick-leisure-centre",
+      "checked": "2026-12-05"
+    },
+    "poolSteps": {
+      "value": 7,
+      "source": "dataset",
+      "evidence": "There are steps into the swimming pool. There are 7 steps. The steps do have handrails. The handrails are on both sides.",
+      "sourceUrl": "https://www.accessable.co.uk/central-bedfordshire-council/access-guides/flitwick-leisure-centre",
+      "checked": "2026-12-05",
+      "note": "AccessAble doesn't say which pool."
+    },
+    "poolLadder": {
+      "value": true,
+      "source": "dataset",
+      "evidence": "There is a ladder type entrance into the water.",
+      "sourceUrl": "https://www.accessable.co.uk/central-bedfordshire-council/access-guides/flitwick-leisure-centre",
+      "checked": "2026-12-05"
+    },
+    "osmBuilding": {
+      "value": "way/339587522",
+      "source": "osm",
+      "evidence": "building=yes, leisure=fitness_centre, name=Flitwick Leisure Centre",
+      "sourceUrl": "https://www.openstreetmap.org/way/339587522",
+      "checked": "2026-12-05"
+    }
+  }
 }

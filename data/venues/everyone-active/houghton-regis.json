@@ -3,14 +3,293 @@
   "name": "Houghton Regis Leisure & Community Centre",
   "operator": "everyone-active",
   "adapter": "everyone-active",
-  "adapterConfig": { "siteId": "0370" },
+  "adapterConfig": {
+    "siteId": "0370"
+  },
   "address": "Parkside Drive, Houghton Regis, LU5 5PX",
-  "location": { "lat": 51.913197144342, "lon": -0.50106631288972 },
+  "location": {
+    "lat": 51.913197144342,
+    "lon": -0.50106631288972
+  },
   "timeZone": "Europe/London",
   "url": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
   "pools": [
-    { "id": "main", "name": "Main pool", "sourceNames": ["Main Pool"] },
-    { "id": "teaching", "name": "Teaching pool", "sourceNames": ["Teaching Pool"] },
-    { "id": "learner", "name": "Learner pool", "sourceNames": ["Learner Pool"] }
-  ]
+    {
+      "id": "main",
+      "name": "Main pool",
+      "sourceNames": [
+        "Main Pool"
+      ],
+      "features": {
+        "lengthM": {
+          "value": 25,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001043 (Main/General): length = 25",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001043&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Active Places marks these dimensions as estimated. Everyone Active's website agrees: “we offer three pools: an eight-lane, 25-metre main pool, a smaller teaching pool, and a water confidence pool”"
+        },
+        "swimmingLanes": {
+          "value": 8,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001043 (Main/General): lanes = 8",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001043&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Everyone Active's website agrees: “we offer three pools: an eight-lane, 25-metre main pool, a smaller teaching pool, and a water confidence pool”"
+        },
+        "widthM": {
+          "value": 17,
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: 8 lane 25m pool drawn about 17 m wide against the 1:100 scale bar",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Measured from the drawing, which says not to scale it. Preferred over Active Places' 21 m, which it marks as estimated and which is unusually wide for 8 lanes."
+        },
+        "minDepthM": {
+          "value": 1,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001043 (Main/General): minimumdepth = 1",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001043&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Active Places marks these dimensions as estimated."
+        },
+        "maxDepthM": {
+          "value": 1.8,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001043 (Main/General): maximumdepth = 1.8",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001043&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Active Places marks these dimensions as estimated."
+        },
+        "movableFloor": {
+          "value": true,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001043 (Main/General): movablefloor = Yes",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001043&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Everyone Active's website mentions a movable floor only in the teaching pool, so this may be wrong. The planning drawings and Swim England's comments mention a movable floor only in the learner pool."
+        },
+        "accessibleEntry": {
+          "value": true,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001043 (Main/General): accessiblepoolentrysystem = Yes",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001043&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "laneAxisBearingDeg": {
+          "value": 45,
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: lanes drawn running left to right",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Approximate: from the plan's north arrow only, which points to the drawing's upper right. The new building isn't mapped in OpenStreetMap yet, so this couldn't be checked against its outline. Lanes run roughly north-east to south-west."
+        },
+        "poolAccess": {
+          "value": "pool pod and dipper on the side next to the confidence water",
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: “Pool Pod”, “Dipper” drawn on the main pool's edge",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        }
+      },
+      "activePlacesId": 70001043
+    },
+    {
+      "id": "teaching",
+      "name": "Teaching pool",
+      "sourceNames": [
+        "Teaching Pool"
+      ],
+      "features": {
+        "movableFloor": {
+          "value": true,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001044 (Learner/Teaching/Training): movablefloor = Yes",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001044&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Everyone Active's website agrees: “We also have a smaller teaching pool, equipped with a moveable floor, and a water confidence pool, both perfect for young children's first water experiences”"
+        },
+        "lengthM": {
+          "value": 16.67,
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: “Learner Pool (16.67 x 10m)”",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "The council's 2022 consultation and the Design and Access Statement round this to 16 m; Sport England's response says 17 m."
+        },
+        "widthM": {
+          "value": 10,
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: “Learner Pool (16.67 x 10m)”",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        },
+        "minDepthM": {
+          "value": 0.9,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001044 (Learner/Teaching/Training): minimumdepth = 0.9",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001044&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Active Places marks these dimensions as estimated."
+        },
+        "maxDepthM": {
+          "value": 0.9,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001044 (Learner/Teaching/Training): maximumdepth = 0.9",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001044&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England",
+          "note": "Active Places marks these dimensions as estimated."
+        },
+        "accessibleEntry": {
+          "value": true,
+          "source": "dataset",
+          "evidence": "Active Places facility 70001044 (Learner/Teaching/Training): accessiblepoolentrysystem = Yes",
+          "sourceUrl": "https://services-eu1.arcgis.com/s9MgJChYyPlPX2Nk/ArcGIS/rest/services/GIS_Active_Places_Power_Swimming_Pools/FeatureServer/16/query?where=facilityid%3D70001044&outFields=*&f=json",
+          "checked": "2026-12-05",
+          "attribution": "Contains Data © Sport England"
+        },
+        "longAxisBearingDeg": {
+          "value": 135,
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: learner pool drawn with its length running top to bottom",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Approximate: from the plan's north arrow only, which points to the drawing's upper right. The new building isn't mapped in OpenStreetMap yet, so this couldn't be checked against its outline."
+        },
+        "position": {
+          "value": "beside the main pool, on the north-east side, in the same pool hall",
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: learner pool drawn to the right of the main pool",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Approximate: from the plan's north arrow only, which points to the drawing's upper right. The new building isn't mapped in OpenStreetMap yet, so this couldn't be checked against its outline."
+        },
+        "ceilingHoist": {
+          "value": true,
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: “Ceiling Hoist” drawn over the learner pool; “Pool Pod” and “Dipper” on its edge",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        }
+      },
+      "activePlacesId": 70001044
+    },
+    {
+      "id": "confidence",
+      "name": "Water confidence pool",
+      "sourceNames": [
+        "Learner Pool"
+      ],
+      "features": {
+        "shallow": {
+          "value": true,
+          "source": "operator",
+          "evidence": "We also have a smaller teaching pool, equipped with a moveable floor, and a water confidence pool, both perfect for young children's first water experiences",
+          "sourceUrl": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+          "checked": "2026-12-05",
+          "note": "Inferred: the timetable's 'Learner Pool' is taken to be the water confidence pool, because the centre has three pools and lessons use 'Teaching Pool' while family and under-5s swims use 'Learner Pool'."
+        },
+        "areaM2": {
+          "value": 39,
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: “GF.41 Confidence Water 39 m²”, drawn with one curved side",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05"
+        },
+        "position": {
+          "value": "beyond the learner pool's far end, next to the poolside showers",
+          "source": "planning",
+          "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: confidence water drawn above the learner pool",
+          "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+          "checked": "2026-12-05",
+          "note": "Approximate: from the plan's north arrow only, which points to the drawing's upper right. The new building isn't mapped in OpenStreetMap yet, so this couldn't be checked against its outline."
+        }
+      }
+    }
+  ],
+  "facilities": {
+    "poolHoist": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Hoist/ pod to support access into pool",
+      "sourceUrl": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+      "checked": "2026-12-05"
+    },
+    "poolStepsWithHandrails": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Steps leading into pool with handrails",
+      "sourceUrl": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+      "checked": "2026-12-05"
+    },
+    "accessibleChanging": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Accessible unisex changing facilities",
+      "sourceUrl": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+      "checked": "2026-12-05"
+    },
+    "changingBedWithHoist": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Changing facility with hoist and changing bed",
+      "sourceUrl": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+      "checked": "2026-12-05"
+    },
+    "changingPlaces": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Changing Places registered",
+      "sourceUrl": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+      "checked": "2026-12-05"
+    },
+    "liftToAllFloors": {
+      "value": true,
+      "source": "operator",
+      "evidence": "Lift access to all floors",
+      "sourceUrl": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+      "checked": "2026-12-05"
+    },
+    "poolPodAndHoist": {
+      "value": true,
+      "source": "operator",
+      "evidence": "a Pool Pod access system and Oxford Dipper hoist to provide access into the main pool and learner pool",
+      "sourceUrl": "https://www.centralbedfordshire.gov.uk/consultation-proposed-community-and-leisure-centre-houghton-regis/plans-proposed-houghton-regis",
+      "checked": "2026-12-05",
+      "note": "From the 2022 consultation, before construction."
+    },
+    "spectatorSeatingArea": {
+      "value": "along the main pool's south-east long side",
+      "source": "planning",
+      "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: “GF.42 Spectator Seating” drawn along the bottom wall of the pool hall",
+      "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+      "checked": "2026-12-05",
+      "note": "Approximate: from the plan's north arrow only, which points to the drawing's upper right. The new building isn't mapped in OpenStreetMap yet, so this couldn't be checked against its outline."
+    },
+    "poolCover": {
+      "value": "at the main pool's south-west end (marked TBC)",
+      "source": "planning",
+      "evidence": "CB/21/05575/REG3, drawing 15060-DB3-B01-00-DR-A-20000 rev C (14 December 2021), Ground Floor Plan: “Pool Cover TBC” drawn at the main pool's left end",
+      "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+      "checked": "2026-12-05",
+      "note": "Approximate: from the plan's north arrow only, which points to the drawing's upper right. The new building isn't mapped in OpenStreetMap yet, so this couldn't be checked against its outline."
+    },
+    "competitionUse": {
+      "value": false,
+      "source": "planning",
+      "evidence": "CB/21/05575/REG3, Sport England consultation response (12 January 2022): “The plans do not currently show either a pool office, a raised end profile of the main tank and therefore my assumption is that the aim is not to host competitive swimming galas.”",
+      "sourceUrl": "https://plantech.centralbedfordshire.gov.uk/PLANTECH/DCWebPages/AcolNetCGI.gov",
+      "checked": "2026-12-05",
+      "note": "Swim England's comment, passed on by Sport England."
+    }
+  }
 }
