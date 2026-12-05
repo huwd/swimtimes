@@ -116,10 +116,21 @@ Houghton Regis uses 3 pool names: "Main Pool", "Teaching Pool" (lessons only) an
 
 ## Reliability and politeness
 
-- The endpoint had recovered by about 13:00 the same day.
 - At about 00:05 on 5 December 2026 the timetable endpoint returned Flitwick's data. By 00:10 it returned `{"message": "Server Error"}` with HTTP 500 for every centre tried, Flitwick included. The centre list endpoint kept working. A sample of the error is in the fixtures, so the failure path can be tested.
 - The website's own timetable section fails the same way ("No results right now, sorry about that!"), so this is the operator's outage, not blocking.
+- The endpoint had recovered by about 13:00 the same day.
 - A run needs one request per configured centre, plus the centre list once a week. Requests are spaced at least 1 second apart, with a descriptive user agent.
+
+### Caching headers
+
+Checked on 5 December 2026, the timetable endpoint supports no conditional requests, so the only way to detect a change is to fetch and compare:
+
+- no `ETag` or `Last-Modified`; `HEAD` returns 200 with neither
+- `Cache-Control: max-age=0, must-revalidate, no-store, nocache, private`, `Pragma: no-cache` and `Expires: Fri, 01 Jan 1990 00:00:00 GMT`
+- `x-ratelimit-limit: 240` and `x-ratelimit-remaining`, over an unknown window
+- a `laravel_session` cookie on every response, which the scraper doesn't need or keep
+
+Two requests a few seconds apart returned byte-identical bodies, so a hash of the body works as a change fingerprint.
 
 ## What the adapter keeps
 
