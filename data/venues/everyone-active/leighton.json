@@ -1,0 +1,15 @@
+{
+  "id": "everyone-active/leighton",
+  "name": "Leighton Leisure and Community Centre",
+  "operator": "everyone-active",
+  "adapter": "everyone-active",
+  "adapterConfig": { "siteId": "0399" },
+  "address": "Pursuit Way, Leighton Buzzard, LU7 3SS",
+  "location": { "lat": 51.927145740518, "lon": -0.63276529312134 },
+  "timeZone": "Europe/London",
+  "url": "https://www.everyoneactive.com/centre/leighton-leisure-and-community-centre/",
+  "pools": [
+    { "id": "main", "name": "Main pool", "sourceNames": ["Main Pool"] },
+    { "id": "teaching", "name": "Teaching pool", "sourceNames": ["Teaching Pool"] }
+  ]
+}

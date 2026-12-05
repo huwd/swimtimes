@@ -1,0 +1,2293 @@
+{
+ "current_page": 1,
+ "data": [
+  {
+   "site_id": "0001",
+   "name": "Stratford Leisure Centre",
+   "lat": 52.1948609,
+   "lon": -1.700075,
+   "address": "Bridgeway, Stratford-Upon-Avon CV37 6YX",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0001-e6a2a0906bad930355124a0549d13cea.png",
+   "contact_telephone": "01789 268826",
+   "contact_email": "stratfordinfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centre/stratford-leisure-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/stratford-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "05:30",
+      "22:30"
+     ],
+     "tue": [
+      "05:30",
+      "22:30"
+     ],
+     "wed": [
+      "05:30",
+      "22:30"
+     ],
+     "thu": [
+      "05:30",
+      "22:30"
+     ],
+     "fri": [
+      "05:30",
+      "22:30"
+     ],
+     "sat": [
+      "06:00",
+      "19:00"
+     ],
+     "sun": [
+      "06:30",
+      "22:00"
+     ]
+    },
+    "other": [],
+    "today": [
+     "06:00",
+     "19:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym",
+    "Group Fitness Studios",
+    "Swimming Pool",
+    "Soft Play",
+    "Ninja Tag Active",
+    "Personal Training",
+    "Wellness Suite",
+    "Sports Hall",
+    "Artificial Football Pitch",
+    "Birthday Parties",
+    "Pool Inflatable",
+    "Cafe",
+    "GP/Exercise Referral",
+    "Events Hire",
+    "Children Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Retail Area"
+   ],
+   "courses": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    35
+   ],
+   "banding": 15,
+   "headline_monthly_price_in_pence": 4499,
+   "headline_annual_price_in_pence": 42490,
+   "council": "Stratford-on-Avon District Council",
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [
+    "technogym"
+   ],
+   "equipment_coming": [],
+   "filterable_facilities_web": [
+    "3G Pitch",
+    "Adult Swimming Lessons",
+    "Artificial Football Pitch",
+    "Badminton Court",
+    "Basketball Court",
+    "Birthday Parties",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Clip 'n Climb",
+    "Events Hire",
+    "GP/Exercise Referral",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Health Suite",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Pool Inflatable",
+    "Retail Area",
+    "Small Pool",
+    "Soft Play",
+    "Sports Hall",
+    "Strength & Conditioning",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Pool",
+    "Teaching Pool",
+    "Toning Suite"
+   ],
+   "filterable_facilities_join": [
+    "1-2-1 Swimming Lessons",
+    "Group Exercise Memberships",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Swim Memberships",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships"
+   ],
+   "filterable_facilities_all": [
+    "1-2-1 Swimming Lessons",
+    "3G Pitch",
+    "Adult Swimming Lessons",
+    "Artificial Football Pitch",
+    "Badminton Court",
+    "Basketball Court",
+    "Birthday Parties",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Clip 'n Climb",
+    "Events Hire",
+    "GP/Exercise Referral",
+    "Group Exercise Memberships",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Health Suite",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Pool Inflatable",
+    "Retail Area",
+    "Small Pool",
+    "Soft Play",
+    "Sports Hall",
+    "Strength & Conditioning",
+    "Swim Memberships",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships",
+    "Swimming Pool",
+    "Teaching Pool",
+    "Toning Suite"
+   ],
+   "filterable_facilities_info": {
+    "283": {
+     "name": "Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "284": {
+     "name": "Personal Training",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "285": {
+     "name": "Strength & Conditioning",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "286": {
+     "name": "Junior Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "287": {
+     "name": "Group Exercise Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "288": {
+     "name": "Group Fitness Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "289": {
+     "name": "Swimming",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "290": {
+     "name": "Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "291": {
+     "name": "Swimming Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "292": {
+     "name": "Main Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "293": {
+     "name": "Teaching Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "294": {
+     "name": "Small Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "295": {
+     "name": "Adult Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "296": {
+     "name": "Children Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "297": {
+     "name": "Toning Suite",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "298": {
+     "name": "Sports Hall",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "299": {
+     "name": "Badminton Court",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "300": {
+     "name": "Basketball Court",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "301": {
+     "name": "Birthday Parties",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "303": {
+     "name": "Artificial Football Pitch",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "304": {
+     "name": "3G Pitch",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "305": {
+     "name": "Clip 'n Climb",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "306": {
+     "name": "Pool Inflatable",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "307": {
+     "name": "Health Suite",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "308": {
+     "name": "Cafe",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "309": {
+     "name": "GP/Exercise Referral",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "310": {
+     "name": "Events Hire",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "311": {
+     "name": "Retail Area",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "312": {
+     "name": "Gym & Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "313": {
+     "name": "Gym Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "314": {
+     "name": "Group Exercise Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "315": {
+     "name": "Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "316": {
+     "name": "Swimming Lessons Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "317": {
+     "name": "Swimming Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "4653": {
+     "name": "1-2-1 Swimming Lessons",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "5881": {
+     "name": "Soft Play",
+     "visible_web": 1,
+     "visible_join": 0
+    }
+   }
+  },
+  {
+   "site_id": "0002",
+   "name": "Southam Leisure Centre",
+   "lat": 52.256952068621985,
+   "lon": -1.395838129447725,
+   "address": "Welsh Road West, Southam CV47 0JW",
+   "static_map_url": "https://everyone-active-prod-next-blnfjig3.s3.eu-west-2.amazonaws.com/maps/0002-adafc704a6448ef1c85d5a59a180f106.png",
+   "contact_telephone": "01926 817788",
+   "contact_email": "SouthamInfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centre/southam-leisure-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/southam-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "06:30",
+      "22:00"
+     ],
+     "tue": [
+      "06:30",
+      "22:00"
+     ],
+     "wed": [
+      "06:30",
+      "22:00"
+     ],
+     "thu": [
+      "06:30",
+      "22:00"
+     ],
+     "fri": [
+      "06:30",
+      "22:00"
+     ],
+     "sat": [
+      "07:00",
+      "17:00"
+     ],
+     "sun": [
+      "07:00",
+      "17:00"
+     ]
+    },
+    "other": [],
+    "today": [
+     "07:00",
+     "17:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym<a id=\"Gym\"></a>",
+    "Group Fitness Studio",
+    "Swimming Pool",
+    "Group Cycling Studio",
+    "Health Suite",
+    "Birthday Parties",
+    "GP/Exercise Referral",
+    "Children Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Retail Area"
+   ],
+   "courses": [
+    0,
+    1,
+    2,
+    5,
+    35
+   ],
+   "banding": 14,
+   "headline_monthly_price_in_pence": 4249,
+   "headline_annual_price_in_pence": 39990,
+   "council": "Stratford-on-Avon District Council",
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [
+    "lifefitness"
+   ],
+   "equipment_coming": [],
+   "filterable_facilities_web": [
+    "Adult Swimming Lessons",
+    "Birthday Parties",
+    "Children Swimming Lessons",
+    "GP/Exercise Referral",
+    "Group Cycling Studio",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Health Suite",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Retail Area",
+    "Sauna",
+    "Sauna & Steam Room",
+    "Steam Room",
+    "Strength & Conditioning",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Pool"
+   ],
+   "filterable_facilities_join": [
+    "1-2-1 Swimming Lessons",
+    "Group Exercise Memberships",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Swim Memberships",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships"
+   ],
+   "filterable_facilities_all": [
+    "1-2-1 Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Birthday Parties",
+    "Children Swimming Lessons",
+    "GP/Exercise Referral",
+    "Group Cycling Studio",
+    "Group Exercise Memberships",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Health Suite",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Retail Area",
+    "Sauna",
+    "Sauna & Steam Room",
+    "Steam Room",
+    "Strength & Conditioning",
+    "Swim Memberships",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships",
+    "Swimming Pool"
+   ],
+   "filterable_facilities_info": {
+    "3272": {
+     "name": "Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3273": {
+     "name": "Personal Training",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3274": {
+     "name": "Strength & Conditioning",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3275": {
+     "name": "Junior Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3276": {
+     "name": "Group Exercise Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3277": {
+     "name": "Group Fitness Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3278": {
+     "name": "Swimming",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3279": {
+     "name": "Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3280": {
+     "name": "Swimming Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3281": {
+     "name": "Main Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3282": {
+     "name": "Adult Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3283": {
+     "name": "Children Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3284": {
+     "name": "Group Cycling Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3285": {
+     "name": "Birthday Parties",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3286": {
+     "name": "Health Suite",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3287": {
+     "name": "Sauna",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3288": {
+     "name": "Steam Room",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3289": {
+     "name": "Sauna & Steam Room",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3290": {
+     "name": "GP/Exercise Referral",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3291": {
+     "name": "Retail Area",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3292": {
+     "name": "Gym & Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3293": {
+     "name": "Gym Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3294": {
+     "name": "Group Exercise Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3295": {
+     "name": "Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3296": {
+     "name": "Swimming Lessons Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3297": {
+     "name": "Swimming Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "4654": {
+     "name": "1-2-1 Swimming Lessons",
+     "visible_web": 0,
+     "visible_join": 1
+    }
+   }
+  },
+  {
+   "site_id": "0003",
+   "name": "Hucknall Leisure Centre",
+   "lat": 53.040917741311,
+   "lon": -1.2001589039586,
+   "address": "Linby Road, Hucknall, Nottingham NG15 7TX",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0003-d795af25d817d242ffb7efcb07f9c909.png",
+   "contact_telephone": "0115 956 8750",
+   "contact_email": "hucknallinfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centre/hucknall-leisure-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/hucknall-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "06:00",
+      "21:00"
+     ],
+     "tue": [
+      "06:00",
+      "21:00"
+     ],
+     "wed": [
+      "06:00",
+      "21:00"
+     ],
+     "thu": [
+      "06:00",
+      "21:00"
+     ],
+     "fri": [
+      "06:00",
+      "21:00"
+     ],
+     "sat": [
+      "08:00",
+      "16:00"
+     ],
+     "sun": [
+      "08:00",
+      "16:00"
+     ]
+    },
+    "other": [],
+    "today": [
+     "08:00",
+     "16:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym",
+    "Group Fitness Studio",
+    "Swimming Pool",
+    "Sports Hall",
+    "Earth & Sky Virtual Studio",
+    "Cafe",
+    "Meeting Room",
+    "Group Cycling Studio",
+    "Squash Courts",
+    "GP/Exercise Referral",
+    "Children Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Retail Area"
+   ],
+   "courses": [
+    0,
+    1,
+    2,
+    5,
+    35
+   ],
+   "banding": 11,
+   "headline_monthly_price_in_pence": 3899,
+   "headline_annual_price_in_pence": 36990,
+   "council": "Ashfield District Council",
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [
+    "technogym"
+   ],
+   "equipment_coming": [],
+   "filterable_facilities_web": [
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Five-a-Side Football",
+    "Group Cycling Studio",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Junior Gym",
+    "Meeting Room",
+    "Personal Training",
+    "Retail Area",
+    "Sports Hall",
+    "Squash Courts",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Pool"
+   ],
+   "filterable_facilities_join": [
+    "1-2-1 Swimming Lessons",
+    "Group Exercise Memberships",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Swim Memberships",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships"
+   ],
+   "filterable_facilities_all": [
+    "1-2-1 Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Five-a-Side Football",
+    "Group Cycling Studio",
+    "Group Exercise Memberships",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Junior Gym",
+    "Meeting Room",
+    "Personal Training",
+    "Retail Area",
+    "Sports Hall",
+    "Squash Courts",
+    "Swim Memberships",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships",
+    "Swimming Pool"
+   ],
+   "filterable_facilities_info": {
+    "516": {
+     "name": "Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "517": {
+     "name": "Personal Training",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "518": {
+     "name": "Junior Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "519": {
+     "name": "Group Exercise Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "520": {
+     "name": "Group Fitness Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "521": {
+     "name": "Group Cycling Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "522": {
+     "name": "Swimming",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "523": {
+     "name": "Swimming Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "524": {
+     "name": "Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "525": {
+     "name": "Adult Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "526": {
+     "name": "Children Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "527": {
+     "name": "1-2-1 Swimming Lessons",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "528": {
+     "name": "Sports Hall",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "529": {
+     "name": "Badminton Court",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "530": {
+     "name": "Five-a-Side Football",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "531": {
+     "name": "Cafe",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "532": {
+     "name": "Meeting Room",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "533": {
+     "name": "Squash Courts",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "534": {
+     "name": "Retail Area",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "535": {
+     "name": "Group Exercise Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "536": {
+     "name": "Gym Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "537": {
+     "name": "Gym & Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "538": {
+     "name": "Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "539": {
+     "name": "Swimming Lessons Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "540": {
+     "name": "Swimming Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    }
+   }
+  },
+  {
+   "site_id": "0011",
+   "name": "Edgewood Leisure Centre",
+   "lat": 53.02605789543837,
+   "lon": -1.2313377857208252,
+   "address": "Christchurch Road, Hucknall NG15 6SA",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0011-921aff31147d01b4eb9af1178f06a85a.png",
+   "contact_telephone": "01159 568 790",
+   "contact_email": "edgewoodinfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centre/edgewood-leisure-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/edgewood-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "CLOSED",
+      "CLOSED"
+     ],
+     "tue": [
+      "CLOSED",
+      "CLOSED"
+     ],
+     "wed": [
+      "CLOSED",
+      "CLOSED"
+     ],
+     "thu": [
+      "CLOSED",
+      "CLOSED"
+     ],
+     "fri": [
+      "CLOSED",
+      "CLOSED"
+     ],
+     "sat": [
+      "CLOSED",
+      "CLOSED"
+     ],
+     "sun": [
+      "CLOSED",
+      "CLOSED"
+     ]
+    },
+    "other": [],
+    "today": [
+     "CLOSED",
+     "CLOSED"
+    ]
+   },
+   "highlighted_facilities": [
+    "Everyone On Demand",
+    "Swimming Pool",
+    "Sports Hall",
+    "Multi Purpose Room",
+    "Martial Arts Studio",
+    "GP/Exercise Referral",
+    "Children Swimming Lessons",
+    "Retail Area "
+   ],
+   "courses": [
+    "0",
+    "1",
+    "5"
+   ],
+   "banding": null,
+   "headline_monthly_price_in_pence": null,
+   "headline_annual_price_in_pence": null,
+   "council": null,
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [],
+   "equipment_coming": []
+  },
+  {
+   "site_id": "0014",
+   "name": "Enderby Leisure and Golf Centre",
+   "lat": 52.583121943786,
+   "lon": -1.2113116125365,
+   "address": "Mill Lane, Enderby LE19 4LX",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0014-05bbea7dce283f9603d1524b5cd500fa.png",
+   "contact_telephone": "0116 275 0234",
+   "contact_email": "enderbyinfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centre/enderby-leisure-and-golf-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/enderby-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "06:30",
+      "21:30"
+     ],
+     "tue": [
+      "06:30",
+      "21:30"
+     ],
+     "wed": [
+      "06:30",
+      "21:30"
+     ],
+     "thu": [
+      "06:30",
+      "21:30"
+     ],
+     "fri": [
+      "06:30",
+      "21:30"
+     ],
+     "sat": [
+      "08:00",
+      "18:00"
+     ],
+     "sun": [
+      "08:00",
+      "18:00"
+     ]
+    },
+    "other": [],
+    "today": [
+     "08:00",
+     "18:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym",
+    "Swimming Pool",
+    "Soft Play",
+    "Golf Course",
+    "Group Cycling Studio",
+    "Sports Hall",
+    "Small Pool",
+    "Adult Swimming Lessons",
+    "Children Swimming Lessons",
+    "Birthday Parties",
+    "Cafe",
+    "Bowls Green",
+    "Retail Area",
+    "GP/Exercise Referral"
+   ],
+   "courses": [
+    0,
+    1,
+    2,
+    5,
+    36
+   ],
+   "banding": 17,
+   "headline_monthly_price_in_pence": 4699,
+   "headline_annual_price_in_pence": 44990,
+   "council": "Blaby District Council",
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [],
+   "equipment_coming": [],
+   "filterable_facilities_web": [
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Basketball Court",
+    "Birthday Parties",
+    "Bowls Green",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Club House",
+    "Five-a-Side Football",
+    "Golf Course",
+    "Group Cycling Studio",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Junior Golf Parties",
+    "Junior Gym",
+    "Personal Training",
+    "Retail Area",
+    "Sauna",
+    "Soft Play",
+    "Spa",
+    "Spa Pool",
+    "Sports Hall",
+    "Steam Room",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Pool",
+    "Teaching Pool"
+   ],
+   "filterable_facilities_join": [
+    "1-2-1 Swimming Lessons",
+    "Golf Memberships",
+    "Group Exercise Memberships",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Swim Memberships",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships"
+   ],
+   "filterable_facilities_all": [
+    "1-2-1 Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Basketball Court",
+    "Birthday Parties",
+    "Bowls Green",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Club House",
+    "Five-a-Side Football",
+    "Golf Course",
+    "Golf Memberships",
+    "Group Cycling Studio",
+    "Group Exercise Memberships",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Junior Golf Parties",
+    "Junior Gym",
+    "Personal Training",
+    "Retail Area",
+    "Sauna",
+    "Soft Play",
+    "Spa",
+    "Spa Pool",
+    "Sports Hall",
+    "Steam Room",
+    "Swim Memberships",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships",
+    "Swimming Pool",
+    "Teaching Pool"
+   ],
+   "filterable_facilities_info": {
+    "2343": {
+     "name": "Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2345": {
+     "name": "Personal Training",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2347": {
+     "name": "Junior Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2349": {
+     "name": "Group Fitness Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2351": {
+     "name": "Group Exercise Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2353": {
+     "name": "Group Cycling Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2355": {
+     "name": "Swimming",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2357": {
+     "name": "Swimming Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2359": {
+     "name": "Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2361": {
+     "name": "Adult Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2363": {
+     "name": "Children Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2365": {
+     "name": "Golf Course",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2367": {
+     "name": "Club House",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2369": {
+     "name": "Junior Golf Parties",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2371": {
+     "name": "Spa",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2373": {
+     "name": "Sauna",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2375": {
+     "name": "Steam Room",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2377": {
+     "name": "Spa Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2378": {
+     "name": "Sports Hall",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2381": {
+     "name": "Badminton Court",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2383": {
+     "name": "Basketball Court",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2385": {
+     "name": "Five-a-Side Football",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2387": {
+     "name": "Teaching Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2389": {
+     "name": "Birthday Parties",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2390": {
+     "name": "Cafe",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2391": {
+     "name": "Bowls Green",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2392": {
+     "name": "Retail Area",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "2393": {
+     "name": "Gym & Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "2394": {
+     "name": "Group Exercise Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "2395": {
+     "name": "Gym Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "2396": {
+     "name": "Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "2397": {
+     "name": "Swimming Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "2398": {
+     "name": "Swimming Lessons Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "4209": {
+     "name": "Golf Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "4623": {
+     "name": "1-2-1 Swimming Lessons",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "5521": {
+     "name": "Soft Play",
+     "visible_web": 1,
+     "visible_join": 0
+    }
+   }
+  },
+  {
+   "site_id": "0015",
+   "name": "ZEveryone Active",
+   "lat": 52.257118449469,
+   "lon": -1.5365236111145,
+   "address": "",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0015-41eeba57027e9f739487fe64ccfcadcb.png",
+   "contact_telephone": "",
+   "contact_email": "",
+   "wordpress_url": "www.everyoneactive.com/centre/zeveryone-active/",
+   "legacy_wordpress_url": null,
+   "opening_times": {
+    "standard": {
+     "": [
+      "",
+      ""
+     ]
+    },
+    "other": []
+   },
+   "highlighted_facilities": [],
+   "courses": [],
+   "banding": null,
+   "headline_monthly_price_in_pence": null,
+   "headline_annual_price_in_pence": null,
+   "council": "Ashfield District Council",
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [],
+   "equipment_coming": []
+  },
+  {
+   "site_id": "0016",
+   "name": "Loughton Leisure Centre",
+   "lat": 51.64837947389712,
+   "lon": 0.05808304959873567,
+   "address": "Traps Hill, Loughton IG10 1SZ",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0016-d686910025dc665da681f8e8a8d69461.png",
+   "contact_telephone": "01992 564 574",
+   "contact_email": "loughtoninfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centres/loughton-leisure-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/loughton-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "06:30",
+      "22:30"
+     ],
+     "tue": [
+      "06:30",
+      "22:30"
+     ],
+     "wed": [
+      "06:30",
+      "22:30"
+     ],
+     "thu": [
+      "06:30",
+      "22:30"
+     ],
+     "fri": [
+      "06:30",
+      "22:30"
+     ],
+     "sat": [
+      "07:00",
+      "19:00"
+     ],
+     "sun": [
+      "07:30",
+      "19:30"
+     ]
+    },
+    "other": [],
+    "today": [
+     "07:00",
+     "19:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym",
+    "Swimming Pool",
+    "Group Exercise Studio",
+    "Creche",
+    "Cafe"
+   ],
+   "courses": [],
+   "banding": null,
+   "headline_monthly_price_in_pence": null,
+   "headline_annual_price_in_pence": null,
+   "council": null,
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [],
+   "equipment_coming": []
+  },
+  {
+   "site_id": "0017",
+   "name": "Sunbury Leisure Centre",
+   "lat": 51.41477200000001,
+   "lon": -0.4216195000000198,
+   "address": "Nursery Road, Sunbury-on-Thames TW16 6LG",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0017-83a2dfbbc7b3f30daa79911325910826.png",
+   "contact_telephone": "0193 277 2287",
+   "contact_email": "sunburyinfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centre/sunbury-leisure-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/sunbury-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "06:00",
+      "22:00"
+     ],
+     "tue": [
+      "06:00",
+      "22:00"
+     ],
+     "wed": [
+      "06:00",
+      "22:00"
+     ],
+     "thu": [
+      "06:00",
+      "22:00"
+     ],
+     "fri": [
+      "06:00",
+      "22:00"
+     ],
+     "sat": [
+      "08:00",
+      "18:00"
+     ],
+     "sun": [
+      "08:00",
+      "22:00"
+     ]
+    },
+    "other": [],
+    "today": [
+     "08:00",
+     "18:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym",
+    "Group Fitness Studio",
+    "Swimming Pool",
+    "Sports Hall",
+    "Everyone On Demand",
+    "Birthday Parties",
+    "GP/Exercise Referral",
+    "Children Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Retail Area "
+   ],
+   "courses": [
+    0,
+    1,
+    4
+   ],
+   "banding": 9,
+   "headline_monthly_price_in_pence": null,
+   "headline_annual_price_in_pence": null,
+   "council": null,
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [],
+   "equipment_coming": [],
+   "filterable_facilities_web": [
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Birthday Parties",
+    "Children Swimming Lessons",
+    "Climbing Wall",
+    "Five-a-Side Football",
+    "GP/Exercise Referral",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Retail Area",
+    "Sports Hall",
+    "Strength & Conditioning",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Pool"
+   ],
+   "filterable_facilities_join": [
+    "1-2-1 Swimming Lessons",
+    "Group Exercise Memberships",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Swim Memberships",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships"
+   ],
+   "filterable_facilities_all": [
+    "1-2-1 Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Birthday Parties",
+    "Children Swimming Lessons",
+    "Climbing Wall",
+    "Five-a-Side Football",
+    "GP/Exercise Referral",
+    "Group Exercise Memberships",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Retail Area",
+    "Sports Hall",
+    "Strength & Conditioning",
+    "Swim Memberships",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships",
+    "Swimming Pool"
+   ],
+   "filterable_facilities_info": {
+    "1615": {
+     "name": "Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1616": {
+     "name": "Personal Training",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1617": {
+     "name": "Strength & Conditioning",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1618": {
+     "name": "Junior Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1619": {
+     "name": "Group Exercise Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1620": {
+     "name": "Group Fitness Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1621": {
+     "name": "Swimming",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1622": {
+     "name": "Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1623": {
+     "name": "Swimming Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1624": {
+     "name": "Main Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1625": {
+     "name": "Adult Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1626": {
+     "name": "Children Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1627": {
+     "name": "Sports Hall",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1628": {
+     "name": "Five-a-Side Football",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1629": {
+     "name": "Badminton Court",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1630": {
+     "name": "Climbing Wall",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1631": {
+     "name": "Birthday Parties",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1632": {
+     "name": "GP/Exercise Referral",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1633": {
+     "name": "Retail Area",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "1634": {
+     "name": "Gym & Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "1635": {
+     "name": "Gym Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "1636": {
+     "name": "Group Exercise Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "1637": {
+     "name": "Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "1638": {
+     "name": "Swimming Lessons Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "1639": {
+     "name": "Swimming Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "4593": {
+     "name": "1-2-1 Swimming Lessons",
+     "visible_web": 0,
+     "visible_join": 1
+    }
+   }
+  },
+  {
+   "site_id": "0018",
+   "name": "Spelthorne Leisure Centre",
+   "lat": 51.43005261089744,
+   "lon": -0.5016641288360688,
+   "address": "Knowle Green, Staines-upon-Thames, TW18 1AJ",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0018-e365ec5125199bd8df8b0bbd4a7bf97e.png",
+   "contact_telephone": "01784 493493",
+   "contact_email": "SpelthorneInfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centre/spelthorne-leisure-centre/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/spelthorne-leisure-centre/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "06:00",
+      "22:00"
+     ],
+     "tue": [
+      "06:00",
+      "22:00"
+     ],
+     "wed": [
+      "06:00",
+      "22:00"
+     ],
+     "thu": [
+      "06:00",
+      "22:00"
+     ],
+     "fri": [
+      "06:00",
+      "22:00"
+     ],
+     "sat": [
+      "07:00",
+      "18:00"
+     ],
+     "sun": [
+      "07:00",
+      "22:00"
+     ]
+    },
+    "other": [],
+    "today": [
+     "07:00",
+     "18:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym",
+    "Group Fitness Studio",
+    "Swimming Pool",
+    "FORTIS",
+    "Events Hire",
+    "Sports Hall",
+    "Squash Courts",
+    "Birthday Parties",
+    "Cafe",
+    "GP/Exercise Referral",
+    "Children Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Retail Area "
+   ],
+   "courses": [
+    12
+   ],
+   "banding": 9,
+   "headline_monthly_price_in_pence": null,
+   "headline_annual_price_in_pence": null,
+   "council": null,
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [],
+   "equipment_coming": [],
+   "filterable_facilities_web": [
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Birthday Parties",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Events Hire",
+    "Five-a-Side Football",
+    "GP/Exercise Referral",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Gymnastics",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Retail Area",
+    "Small Pool",
+    "Sports Hall",
+    "Squash Courts",
+    "Strength & Conditioning",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Pool",
+    "Table Tennis",
+    "Teaching Pool"
+   ],
+   "filterable_facilities_join": [
+    "1-2-1 Swimming Lessons",
+    "Fortis Memberships",
+    "Group Exercise Memberships",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Swim Memberships",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships"
+   ],
+   "filterable_facilities_all": [
+    "1-2-1 Swimming Lessons",
+    "Adult Swimming Lessons",
+    "Badminton Court",
+    "Birthday Parties",
+    "Cafe",
+    "Children Swimming Lessons",
+    "Events Hire",
+    "Five-a-Side Football",
+    "Fortis Memberships",
+    "GP/Exercise Referral",
+    "Group Exercise Memberships",
+    "Group Exercise Studio",
+    "Group Fitness Studio",
+    "Gym",
+    "Gym & Swim Memberships",
+    "Gym Memberships",
+    "Gymnastics",
+    "Junior Gym",
+    "Main Pool",
+    "Personal Training",
+    "Retail Area",
+    "Small Pool",
+    "Sports Hall",
+    "Squash Courts",
+    "Strength & Conditioning",
+    "Swim Memberships",
+    "Swimming",
+    "Swimming Lessons",
+    "Swimming Lessons Memberships",
+    "Swimming Memberships",
+    "Swimming Pool",
+    "Table Tennis",
+    "Teaching Pool"
+   ],
+   "filterable_facilities_info": {
+    "3346": {
+     "name": "Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3347": {
+     "name": "Personal Training",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3348": {
+     "name": "Junior Gym",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3349": {
+     "name": "Strength & Conditioning",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3350": {
+     "name": "Group Exercise Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3351": {
+     "name": "Group Fitness Studio",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3352": {
+     "name": "Swimming",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3353": {
+     "name": "Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3354": {
+     "name": "Swimming Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3355": {
+     "name": "Main Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3356": {
+     "name": "Teaching Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3357": {
+     "name": "Small Pool",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3358": {
+     "name": "Adult Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3359": {
+     "name": "Children Swimming Lessons",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3361": {
+     "name": "Events Hire",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3362": {
+     "name": "Sports Hall",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3363": {
+     "name": "Five-a-Side Football",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3364": {
+     "name": "Badminton Court",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3365": {
+     "name": "Squash Courts",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3366": {
+     "name": "Birthday Parties",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3367": {
+     "name": "Gymnastics",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3368": {
+     "name": "Table Tennis",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3370": {
+     "name": "Cafe",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3371": {
+     "name": "GP/Exercise Referral",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3372": {
+     "name": "Retail Area",
+     "visible_web": 1,
+     "visible_join": 0
+    },
+    "3373": {
+     "name": "Gym & Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3374": {
+     "name": "Gym Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3375": {
+     "name": "Group Exercise Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3376": {
+     "name": "Swim Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3377": {
+     "name": "Swimming Lessons Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3378": {
+     "name": "Fortis Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "3379": {
+     "name": "Swimming Memberships",
+     "visible_web": 0,
+     "visible_join": 1
+    },
+    "4576": {
+     "name": "1-2-1 Swimming Lessons",
+     "visible_web": 0,
+     "visible_join": 1
+    }
+   }
+  },
+  {
+   "site_id": "0019",
+   "name": "Waltham Abbey Swimming Pool",
+   "lat": 51.68131925225294,
+   "lon": 0.007766984655745546,
+   "address": "Roundhills, Waltham Abbey EN9 1UP",
+   "static_map_url": "https://everyone-active-prod-6twnmoue.s3.eu-west-2.amazonaws.com/maps/0019-b96fd99d6e4554af255f45aacaeb4cf0.png",
+   "contact_telephone": "01992 716 733",
+   "contact_email": "walthaminfo@everyoneactive.com",
+   "wordpress_url": "www.everyoneactive.com/centres/waltham-abbey-swimming-pool/",
+   "legacy_wordpress_url": "https://www.everyoneactive.com/centre/waltham-abbey-swimming-pool/",
+   "opening_times": {
+    "standard": {
+     "mon": [
+      "06:30",
+      "22:00"
+     ],
+     "tue": [
+      "06:30",
+      "22:00"
+     ],
+     "wed": [
+      "06:30",
+      "22:00"
+     ],
+     "thu": [
+      "06:30",
+      "22:00"
+     ],
+     "fri": [
+      "06:30",
+      "22:00"
+     ],
+     "sat": [
+      "07:30",
+      "18:00"
+     ],
+     "sun": [
+      "08:30",
+      "19:30"
+     ]
+    },
+    "other": [],
+    "today": [
+     "07:30",
+     "18:00"
+    ]
+   },
+   "highlighted_facilities": [
+    "Gym",
+    "Swimming Pool",
+    "Group Exercise Studio",
+    "Sauna"
+   ],
+   "courses": [],
+   "banding": null,
+   "headline_monthly_price_in_pence": null,
+   "headline_annual_price_in_pence": null,
+   "council": null,
+   "agency_model": 0,
+   "popular_activities": [],
+   "equipment_installed": [],
+   "equipment_coming": []
+  }
+ ],
+ "first_page_url": "/?page=1",
+ "from": 1,
+ "last_page": 32,
+ "last_page_url": "/?page=32",
+ "links": [
+  {
+   "url": null,
+   "label": "pagination.previous",
+   "page": null,
+   "active": false
+  },
+  {
+   "url": "/?page=1",
+   "label": "1",
+   "page": 1,
+   "active": true
+  },
+  {
+   "url": "/?page=2",
+   "label": "2",
+   "page": 2,
+   "active": false
+  },
+  {
+   "url": "/?page=3",
+   "label": "3",
+   "page": 3,
+   "active": false
+  },
+  {
+   "url": "/?page=4",
+   "label": "4",
+   "page": 4,
+   "active": false
+  },
+  {
+   "url": "/?page=5",
+   "label": "5",
+   "page": 5,
+   "active": false
+  },
+  {
+   "url": "/?page=6",
+   "label": "6",
+   "page": 6,
+   "active": false
+  },
+  {
+   "url": "/?page=7",
+   "label": "7",
+   "page": 7,
+   "active": false
+  },
+  {
+   "url": "/?page=8",
+   "label": "8",
+   "page": 8,
+   "active": false
+  },
+  {
+   "url": "/?page=9",
+   "label": "9",
+   "page": 9,
+   "active": false
+  },
+  {
+   "url": "/?page=10",
+   "label": "10",
+   "page": 10,
+   "active": false
+  },
+  {
+   "url": null,
+   "label": "...",
+   "active": false
+  },
+  {
+   "url": "/?page=31",
+   "label": "31",
+   "page": 31,
+   "active": false
+  },
+  {
+   "url": "/?page=32",
+   "label": "32",
+   "page": 32,
+   "active": false
+  },
+  {
+   "url": "/?page=2",
+   "label": "pagination.next",
+   "page": 2,
+   "active": false
+  }
+ ],
+ "next_page_url": "/?page=2",
+ "path": "/",
+ "per_page": 10,
+ "prev_page_url": null,
+ "to": 10,
+ "total": 320,
+ "facilities": [
+  "Adult Swimming Lessons",
+  "Artificial Football Pitch",
+  "Birthday Parties",
+  "Bowls Green",
+  "Cafe",
+  "Children Swimming Lessons",
+  "Creche",
+  "Earth & Sky Virtual Studio",
+  "Events Hire",
+  "Everyone On Demand",
+  "FORTIS",
+  "GP/Exercise Referral",
+  "Golf Course",
+  "Group Cycling Studio",
+  "Group Exercise Studio",
+  "Group Fitness Studio",
+  "Group Fitness Studios",
+  "Gym",
+  "Gym<a id=\"Gym\"></a>",
+  "Health Suite",
+  "Martial Arts Studio",
+  "Meeting Room",
+  "Multi Purpose Room",
+  "Ninja Tag Active",
+  "Personal Training",
+  "Pool Inflatable",
+  "Retail Area",
+  "Retail Area ",
+  "Sauna",
+  "Small Pool",
+  "Soft Play",
+  "Sports Hall",
+  "Squash Courts",
+  "Swimming Pool",
+  "Wellness Suite"
+ ],
+ "activities": [],
+ "filterable_facilities_web": [
+  "3G Pitch",
+  "Adult Swimming Lessons",
+  "Artificial Football Pitch",
+  "Badminton Court",
+  "Basketball Court",
+  "Birthday Parties",
+  "Bowls Green",
+  "Cafe",
+  "Children Swimming Lessons",
+  "Climbing Wall",
+  "Clip 'n Climb",
+  "Club House",
+  "Events Hire",
+  "Five-a-Side Football",
+  "GP/Exercise Referral",
+  "Golf Course",
+  "Group Cycling Studio",
+  "Group Exercise Studio",
+  "Group Fitness Studio",
+  "Gym",
+  "Gymnastics",
+  "Health Suite",
+  "Junior Golf Parties",
+  "Junior Gym",
+  "Main Pool",
+  "Meeting Room",
+  "Personal Training",
+  "Pool Inflatable",
+  "Retail Area",
+  "Sauna",
+  "Sauna & Steam Room",
+  "Small Pool",
+  "Soft Play",
+  "Spa",
+  "Spa Pool",
+  "Sports Hall",
+  "Squash Courts",
+  "Steam Room",
+  "Strength & Conditioning",
+  "Swimming",
+  "Swimming Lessons",
+  "Swimming Pool",
+  "Table Tennis",
+  "Teaching Pool",
+  "Toning Suite"
+ ],
+ "filterable_facilities_join": [
+  "1-2-1 Swimming Lessons",
+  "Fortis Memberships",
+  "Golf Memberships",
+  "Group Exercise Memberships",
+  "Gym & Swim Memberships",
+  "Gym Memberships",
+  "Swim Memberships",
+  "Swimming Lessons Memberships",
+  "Swimming Memberships"
+ ],
+ "filterable_facilities_all": [
+  "1-2-1 Swimming Lessons",
+  "3G Pitch",
+  "Adult Swimming Lessons",
+  "Artificial Football Pitch",
+  "Badminton Court",
+  "Basketball Court",
+  "Birthday Parties",
+  "Bowls Green",
+  "Cafe",
+  "Children Swimming Lessons",
+  "Climbing Wall",
+  "Clip 'n Climb",
+  "Club House",
+  "Events Hire",
+  "Five-a-Side Football",
+  "Fortis Memberships",
+  "GP/Exercise Referral",
+  "Golf Course",
+  "Golf Memberships",
+  "Group Cycling Studio",
+  "Group Exercise Memberships",
+  "Group Exercise Studio",
+  "Group Fitness Studio",
+  "Gym",
+  "Gym & Swim Memberships",
+  "Gym Memberships",
+  "Gymnastics",
+  "Health Suite",
+  "Junior Golf Parties",
+  "Junior Gym",
+  "Main Pool",
+  "Meeting Room",
+  "Personal Training",
+  "Pool Inflatable",
+  "Retail Area",
+  "Sauna",
+  "Sauna & Steam Room",
+  "Small Pool",
+  "Soft Play",
+  "Spa",
+  "Spa Pool",
+  "Sports Hall",
+  "Squash Courts",
+  "Steam Room",
+  "Strength & Conditioning",
+  "Swim Memberships",
+  "Swimming",
+  "Swimming Lessons",
+  "Swimming Lessons Memberships",
+  "Swimming Memberships",
+  "Swimming Pool",
+  "Table Tennis",
+  "Teaching Pool",
+  "Toning Suite"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "everyone-active/houghton-regis",
+  "name": "Houghton Regis Leisure & Community Centre",
+  "operator": "everyone-active",
+  "adapter": "everyone-active",
+  "adapterConfig": { "siteId": "0370" },
+  "address": "Parkside Drive, Houghton Regis, LU5 5PX",
+  "location": { "lat": 51.913197144342, "lon": -0.50106631288972 },
+  "timeZone": "Europe/London",
+  "url": "https://www.everyoneactive.com/centre/houghton-regis-leisure-community-centre/",
+  "pools": [
+    { "id": "main", "name": "Main pool", "sourceNames": ["Main Pool"] },
+    { "id": "teaching", "name": "Teaching pool", "sourceNames": ["Teaching Pool"] },
+    { "id": "learner", "name": "Learner pool", "sourceNames": ["Learner Pool"] }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "https://api.everyoneactive.com/v1.0/centres/0295/timetable": { "status": 200, "file": "everyone-active/2026-12-05/timetable-0295.json" },
+  "https://api.everyoneactive.com/v1.0/centres/0399/timetable": { "status": 200, "file": "everyone-active/2026-12-05/timetable-0399.json" },
+  "https://api.everyoneactive.com/v1.0/centres/0370/timetable": { "status": 200, "file": "everyone-active/2026-12-05/timetable-0370.json" }
+}

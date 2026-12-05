@@ -1,0 +1,15 @@
+{
+  "id": "everyone-active/flitwick",
+  "name": "Flitwick Leisure Centre",
+  "operator": "everyone-active",
+  "adapter": "everyone-active",
+  "adapterConfig": { "siteId": "0295" },
+  "address": "Steppingley Road, Flitwick, Bedford, MK45 1TH",
+  "location": { "lat": 52.009438528336, "lon": -0.50813472911378 },
+  "timeZone": "Europe/London",
+  "url": "https://www.everyoneactive.com/centre/flitwick-leisure-centre/",
+  "pools": [
+    { "id": "main", "name": "Main pool", "sourceNames": ["Main Pool"] },
+    { "id": "teaching", "name": "Teaching pool", "sourceNames": ["Teaching Pool"] }
+  ]
+}
