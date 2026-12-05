@@ -5,6 +5,7 @@ import type { SiteSession } from "../site-data.ts";
 const session = (over: Partial<SiteSession>): SiteSession => ({
   id: over.name ?? "s",
   venueId: "op/venue",
+  poolId: "main",
   poolName: "Main pool",
   date: "2026-12-07",
   start: "09:00",

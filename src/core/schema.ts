@@ -76,6 +76,47 @@ export const Pool = z.object({
 });
 export type Pool = z.infer<typeof Pool>;
 
+/** One pool's rectangle on a venue's floor plan, in metres. The plan's x axis points right and its y axis down. */
+export const PoolPlacement = z.object({
+  poolId: z.string(),
+  x: z.number(),
+  y: z.number(),
+  /** Size along the plan's x axis. */
+  w: z.number().positive(),
+  /** Size along the plan's y axis. */
+  h: z.number().positive(),
+  /** Which plan axis the lanes run along, for pools with lanes. Lane 1 is at the smaller coordinate across the lanes. */
+  lanesAlong: z.enum(["x", "y"]).optional(),
+  /** Lanes used for each lane-speed tag, such as `{ "lane-fast": [7, 8] }`, when known. */
+  laneUse: z.record(z.string(), z.array(z.number().int().positive())).default({}),
+});
+export type PoolPlacement = z.infer<typeof PoolPlacement>;
+
+/** Where a venue's pools sit relative to each other, for drawing them to scale with north up. */
+export const VenueLayout = z.object({
+  /** Compass bearing, in degrees clockwise from north, of the plan's x axis. */
+  planBearingDeg: z.number(),
+  /** Whether the bearing has been checked, for example against the building outline in OpenStreetMap or on a visit. */
+  bearingChecked: z.boolean(),
+  source: FactSource,
+  /** Where the positions came from and how the bearing was found. */
+  note: z.string(),
+  /** A plan point, in metres, pinned to a place on the map. Everything else is placed relative to it. */
+  anchor: z.object({ plan: z.tuple([z.number(), z.number()]), lon: z.number(), lat: z.number() }),
+  /** The building's outline from OpenStreetMap, as [lon, lat] points, when it is mapped. */
+  building: z
+    .object({
+      osmId: z.string(),
+      ring: z.array(z.tuple([z.number(), z.number()])).min(4),
+      checked: LocalDate,
+      attribution: z.string(),
+    })
+    .nullable()
+    .default(null),
+  pools: z.array(PoolPlacement),
+});
+export type VenueLayout = z.infer<typeof VenueLayout>;
+
 export const Venue = z.object({
   id: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/),
   name: z.string(),
@@ -88,6 +129,7 @@ export const Venue = z.object({
   url: z.url().nullable().default(null),
   pools: z.array(Pool).default([]),
   facilities: z.record(z.string(), Fact).default({}),
+  layout: VenueLayout.nullable().default(null),
   enabled: z.boolean().default(true),
 });
 export type Venue = z.infer<typeof Venue>;

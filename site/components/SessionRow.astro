@@ -3,8 +3,12 @@ import type { SiteSession } from "../../src/core/site-data.ts";
 
 interface Props {
   session: SiteSession;
+  /** Whether the session's pool is on the venue's pool map. */
+  onMap?: boolean;
+  /** Lanes the session uses, when known. */
+  lanes?: number[];
 }
-const { session: s } = Astro.props;
+const { session: s, onMap = false, lanes = [] } = Astro.props;
 const BUSY = new Set(["lessons", "club", "closed"]);
 const TAG_LABELS: Record<string, string> = {
   "women-only": "women only", "men-only": "men only", "over-50s": "50+", "over-60s": "60+",
@@ -20,7 +24,15 @@ const meta = [
     : null,
 ].filter(Boolean).join(" · ");
 ---
-<li class:list={["session", { busy: BUSY.has(s.activity) }]} data-activity={s.activity}>
+<li
+  class:list={["session", { busy: BUSY.has(s.activity) }]}
+  data-activity={s.activity}
+  data-pool-id={onMap ? s.poolId : undefined}
+  data-pool-name={onMap ? s.poolName : undefined}
+  data-lanes={onMap && lanes.length > 0 ? lanes.join(",") : undefined}
+  data-lane-session={onMap && s.activity === "lane-swim" ? "" : undefined}
+  tabindex={onMap ? 0 : undefined}
+>
   <span class="time">{s.start}–{s.end}</span>
   <span class="what">
     <span class="name">{s.name}</span>

@@ -1,4 +1,6 @@
 ---
+import { lanesForSession } from "../../../../src/core/layout.ts";
+import PoolMap from "../../../components/PoolMap.astro";
 import SessionRow from "../../../components/SessionRow.astro";
 import Base from "../../../layouts/Base.astro";
 import { loadSiteData } from "../../../lib/data.ts";
@@ -18,6 +20,11 @@ const sessions = data.sessions.filter((s) => s.venueId === venueId);
 const dates = [...new Set(sessions.map((s) => s.date))].sort();
 const label = (d: string) =>
   new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+const mapped = new Map((v.layout?.pools ?? []).map((p) => [p.poolId, p]));
+const rowProps = (s: (typeof sessions)[number]) => {
+  const pool = s.poolId ? mapped.get(s.poolId) : undefined;
+  return { onMap: pool !== undefined, lanes: pool ? lanesForSession(pool, s.tags) : [] };
+};
 const since = v.lastSuccessAt
   ? new Date(v.lastSuccessAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: v.timeZone })
   : null;
@@ -32,6 +39,12 @@ const since = v.lastSuccessAt
   {v.status === "no-data" && <p class="notice">No timetable yet: the operator's site hasn't returned data for this venue.</p>}
   {v.status === "ok" && since && <p class="muted small">Updated {since}. Times are the centre's usual week; check with the centre before you go.</p>}
 
+  <div class:list={["venue-layout", { "has-map": v.layout }]}>
+  {v.layout && (
+    <aside class="venue-map">
+      <PoolMap layout={v.layout} venueName={v.name} />
+    </aside>
+  )}
   {dates.length > 0 && (
     <div id="venue-days" data-time-zone={v.timeZone}>
       <div class="controls">
@@ -46,12 +59,13 @@ const since = v.lastSuccessAt
         <section class="card" data-date={d} hidden={i !== 0}>
           <h2>{label(d)}</h2>
           <ul class="sessions">
-            {sessions.filter((s) => s.date === d).map((s) => <SessionRow session={s} />)}
+            {sessions.filter((s) => s.date === d).map((s) => <SessionRow session={s} {...rowProps(s)} />)}
           </ul>
         </section>
       ))}
     </div>
   )}
+  </div>
   <script>
     import "../../../scripts/venue.ts";
   </script>

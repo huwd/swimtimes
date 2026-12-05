@@ -291,5 +291,44 @@
       "checked": "2026-12-05",
       "note": "Swim England's comment, passed on by Sport England."
     }
+  },
+  "layout": {
+    "planBearingDeg": 45,
+    "bearingChecked": false,
+    "source": "planning",
+    "note": "Pool positions measured from the ground floor plan of CB/21/05575/REG3 (drawing 15060-DB3-B01-00-DR-A-20000 rev C), using pool sizes from the venue's facts. The bearing is read from the plan's north arrow only, because the new building isn't in OpenStreetMap yet, so there's no outline to check it against or draw.",
+    "anchor": {
+      "plan": [
+        0,
+        0
+      ],
+      "lon": -0.50106631288972,
+      "lat": 51.913197144342
+    },
+    "building": null,
+    "pools": [
+      {
+        "poolId": "main",
+        "x": 0,
+        "y": 0,
+        "w": 25,
+        "h": 17,
+        "lanesAlong": "x"
+      },
+      {
+        "poolId": "teaching",
+        "x": 29.5,
+        "y": 2.8,
+        "w": 10,
+        "h": 16.67
+      },
+      {
+        "poolId": "confidence",
+        "x": 30.2,
+        "y": -2.3,
+        "w": 11,
+        "h": 3.6
+      }
+    ]
   }
 }

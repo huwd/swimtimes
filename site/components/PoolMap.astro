@@ -1,0 +1,75 @@
+---
+import type { Point, SiteLayout } from "../../src/core/layout.ts";
+
+interface Props {
+  layout: SiteLayout;
+  venueName: string;
+}
+const { layout, venueName } = Astro.props;
+const { minE, maxE, minN, maxN } = layout.bounds;
+
+// SVG units are metres, with y pointing south so north is up.
+// A margin of an eighth of the pools' size leaves room for the north arrow and scale bar; the building is clipped.
+const pad = Math.max(maxE - minE, maxN - minN) / 8;
+const width = maxE - minE + pad * 2;
+const height = maxN - minN + pad * 2;
+const viewBox = `${(minE - pad).toFixed(2)} ${(-maxN - pad).toFixed(2)} ${width.toFixed(2)} ${height.toFixed(2)}`;
+const points = (ps: Point[]) => ps.map(([e, n]) => `${e.toFixed(2)},${(-n).toFixed(2)}`).join(" ");
+const label = Math.max(width, height) / 34;
+
+// Each label runs along its pool's longer side, kept upright, and shrinks to fit. "pool" is dropped because the shape says it.
+const side = (a: Point, b: Point) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+const poolLabel = (outline: Point[], centre: Point, name: string) => {
+  const text = name.replace(/\s+pool$/i, "");
+  const [a, b, c] = [outline[0]!, outline[1]!, outline[2]!];
+  const [from, to] = side(a, b) >= side(b, c) ? [a, b] : [b, c];
+  let angle = (Math.atan2(-(to[1] - from[1]), to[0] - from[0]) * 180) / Math.PI;
+  if (angle > 90) angle -= 180;
+  if (angle < -90) angle += 180;
+  const across = Math.min(side(a, b), side(b, c));
+  const size = Math.min(label, (side(from, to) * 0.85) / (text.length * 0.58), across * 0.6);
+  return { text, x: centre[0], y: -centre[1], angle, size };
+};
+
+// North arrow and 10 m scale bar, tucked into the top-left and bottom-left corners.
+const left = minE - pad + label;
+const top = -maxN - pad + label;
+const bottom = -minN + pad - label;
+---
+<figure class="pool-map">
+  <svg viewBox={viewBox} role="img" aria-labelledby="pool-map-title">
+    <title id="pool-map-title">Pools at {venueName}, drawn to scale with north up</title>
+    {layout.building && <polygon class="building" points={points(layout.building)} />}
+    {layout.pools.map((p) => (
+      <g class="pool" data-pool-id={p.poolId} data-pool-name={p.name}>
+        <polygon class="water" points={points(p.outline)} />
+        {p.lanes.map((l) => <polygon class="lane" data-lane={l.number} points={points(l.outline)} />)}
+        {(() => {
+          const l = poolLabel(p.outline, p.centre, p.name);
+          return (
+            <text class="pool-label" x={l.x.toFixed(2)} y={l.y.toFixed(2)} font-size={l.size.toFixed(2)} transform={`rotate(${l.angle.toFixed(1)} ${l.x.toFixed(2)} ${l.y.toFixed(2)})`}>
+              {l.text}
+            </text>
+          );
+        })()}
+      </g>
+    ))}
+    <g class="north" transform={`translate(${left.toFixed(2)} ${top.toFixed(2)})`} aria-hidden="true">
+      <path d={`M0 ${(label * 2.2).toFixed(2)} L${(label * 0.6).toFixed(2)} 0 L${(label * 1.2).toFixed(2)} ${(label * 2.2).toFixed(2)} L${(label * 0.6).toFixed(2)} ${(label * 1.6).toFixed(2)} Z`} />
+      <text x={(label * 1.6).toFixed(2)} y={(label * 1.4).toFixed(2)} font-size={label.toFixed(2)}>N</text>
+    </g>
+    <g class="scale" aria-hidden="true">
+      <line x1={left.toFixed(2)} x2={(left + 10).toFixed(2)} y1={bottom.toFixed(2)} y2={bottom.toFixed(2)} />
+      <text x={(left + 11).toFixed(2)} y={(bottom + label * 0.35).toFixed(2)} font-size={(label * 0.85).toFixed(2)}>10 m</text>
+    </g>
+  </svg>
+  <figcaption>
+    <p id="pool-map-status" class="pool-map-status" aria-live="polite">Point at a session to see where it is.</p>
+    {!layout.bearingChecked && <p class="small notice">The direction of this layout hasn't been checked, so the pools may be turned or at the other end of the building.</p>}
+    <details class="small muted">
+      <summary>About this drawing</summary>
+      <p>{layout.note}</p>
+      {layout.attributions.length > 0 && <p>{layout.attributions.join(". ")}.</p>}
+    </details>
+  </figcaption>
+</figure>

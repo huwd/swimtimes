@@ -279,5 +279,86 @@
       "sourceUrl": "https://www.openstreetmap.org/way/339587522",
       "checked": "2026-12-05"
     }
+  },
+  "layout": {
+    "planBearingDeg": 128,
+    "bearingChecked": false,
+    "source": "planning",
+    "note": "Pool positions measured from the scanned ground floor plan of CB/14/01967/REG3 (drawing 20227 G2-GA-001 rev G). The lanes run along the building's long axis, which OpenStreetMap puts at 38°, but the plan's north arrow isn't legible and the OpenStreetMap outline is a plain rectangle, so the pools may be at the other end of the building: the drawing could be rotated 180°. The plan's building is centred in the outline.",
+    "anchor": {
+      "plan": [
+        11.5,
+        -16.7
+      ],
+      "lon": -0.5080325,
+      "lat": 52.0093631375
+    },
+    "building": {
+      "osmId": "way/339587522",
+      "ring": [
+        [
+          -0.5079823,
+          52.0099047
+        ],
+        [
+          -0.5074543,
+          52.0096501
+        ],
+        [
+          -0.5076514,
+          52.0094952
+        ],
+        [
+          -0.5078342,
+          52.0093516
+        ],
+        [
+          -0.507953,
+          52.0092582
+        ],
+        [
+          -0.5080868,
+          52.0091531
+        ],
+        [
+          -0.508385,
+          52.0089188
+        ],
+        [
+          -0.508913,
+          52.0091734
+        ],
+        [
+          -0.5079823,
+          52.0099047
+        ]
+      ],
+      "checked": "2026-12-05",
+      "attribution": "© OpenStreetMap contributors, ODbL"
+    },
+    "pools": [
+      {
+        "poolId": "main",
+        "x": 0,
+        "y": 0,
+        "w": 17,
+        "h": 25,
+        "lanesAlong": "y"
+      },
+      {
+        "poolId": "teaching",
+        "x": 4.9,
+        "y": -10.6,
+        "w": 13,
+        "h": 8
+      },
+      {
+        "poolId": "confidence",
+        "x": -2.5,
+        "y": -11,
+        "w": 6.6,
+        "h": 8.9
+      }
+    ]
   }
 }

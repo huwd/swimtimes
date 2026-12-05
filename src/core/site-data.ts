@@ -1,3 +1,4 @@
+import { type SiteLayout, venueLayout } from "./layout.ts";
 import type { Activity, Session, StructuredRule, Venue, VenueTimetable } from "./schema.ts";
 
 /** Compact, browser-safe view of the published data, for the site and its client scripts. */
@@ -11,11 +12,14 @@ export interface SiteVenue {
   lastSuccessAt: string | null;
   lastError: string | null;
   window: { from: string; to: string } | null;
+  /** The venue's pools drawn to scale, when their layout is known. */
+  layout: SiteLayout | null;
 }
 
 export interface SiteSession {
   id: string;
   venueId: string;
+  poolId: string | null;
   poolName: string | null;
   date: string;
   start: string;
@@ -44,6 +48,7 @@ export function toSiteSession(s: Session): SiteSession {
   return {
     id: s.id,
     venueId: s.venueId,
+    poolId: s.poolId,
     poolName: s.poolName,
     date: s.date,
     start: s.localStart,
@@ -80,6 +85,7 @@ export function toSiteData(
         lastSuccessAt: t?.lastSuccessAt ?? null,
         lastError: t?.lastError ?? null,
         window: t?.window ?? null,
+        layout: venueLayout(v),
       };
     }),
     sessions: enabled.flatMap((v) => (timetables.get(v.id)?.sessions ?? []).map(toSiteSession)),

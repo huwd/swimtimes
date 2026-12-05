@@ -267,5 +267,86 @@
       "checked": "2026-12-05",
       "note": "Sport England's consultation response (31 October 2023) passed on Swim England's warning that a pool pod in the learner pool only works when its movable floor is at full depth."
     }
+  },
+  "layout": {
+    "planBearingDeg": 53,
+    "bearingChecked": true,
+    "source": "planning",
+    "note": "Pool positions measured from the ground floor plan of CB/23/03199/REG3 (drawing 14601-DB3-B01-00-DR-A-20000 rev P09), using pool sizes from the venue's facts. The plan's north arrow and the OpenStreetMap outline agree on the bearing. The plan's pool hall corner is pinned to the outline's north-west corner; the outline is simplified, so positions are approximate to a few metres.",
+    "anchor": {
+      "plan": [
+        -1.7,
+        -6.6
+      ],
+      "lon": -0.6319582,
+      "lat": 51.9276186
+    },
+    "building": {
+      "osmId": "way/1537916297",
+      "ring": [
+        [
+          -0.631372,
+          51.9278899
+        ],
+        [
+          -0.6319582,
+          51.9276186
+        ],
+        [
+          -0.6316866,
+          51.9273817
+        ],
+        [
+          -0.6313085,
+          51.9275631
+        ],
+        [
+          -0.6311277,
+          51.9274136
+        ],
+        [
+          -0.630853,
+          51.9275368
+        ],
+        [
+          -0.6311728,
+          51.9277891
+        ],
+        [
+          -0.6312218,
+          51.9277664
+        ],
+        [
+          -0.631372,
+          51.9278899
+        ]
+      ],
+      "checked": "2026-12-05",
+      "attribution": "© OpenStreetMap contributors, ODbL"
+    },
+    "pools": [
+      {
+        "poolId": "main",
+        "x": 0,
+        "y": 0,
+        "w": 25,
+        "h": 17,
+        "lanesAlong": "x"
+      },
+      {
+        "poolId": "teaching",
+        "x": 29.6,
+        "y": 0,
+        "w": 10,
+        "h": 16.67
+      },
+      {
+        "poolId": "confidence",
+        "x": 37.5,
+        "y": 21.5,
+        "w": 8,
+        "h": 3.5
+      }
+    ]
   }
 }
