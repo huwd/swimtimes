@@ -22,6 +22,7 @@
   },
   "include": [
     "src/**/*.ts",
-    "site/**/*.ts"
+    "site/**/*.ts",
+    "workers/**/*.ts"
   ]
 }

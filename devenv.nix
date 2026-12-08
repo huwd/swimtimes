@@ -15,6 +15,8 @@
     # Used by editors and the Claude Code TypeScript LSP plugin.
     pkgs.typescript-language-server
     pkgs.git
+    # Cloudflare's CLI, for testing a Worker relay and Cloudflare Pages.
+    pkgs.wrangler
   ];
 
   enterTest = ''
