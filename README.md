@@ -27,7 +27,7 @@ direnv allow     # or: devenv shell
 
 ## Publishing
 
-The site is published by the Cloudflare Worker `swimtimes`, which serves `dist/` as static files (see `wrangler.jsonc`). Workers Builds builds it from this repository with `scripts/cloudflare-build.sh`, which:
+The site is published at <https://swimtimes.huwdiprose.co.uk/> by the Cloudflare Worker `swimtimes`, which serves `dist/` as static files (see `wrangler.jsonc`). Workers Builds builds it from this repository with `scripts/cloudflare-build.sh`, which:
 
 1. restores the last pushed timetables from the `data` branch
 2. scrapes every venue
