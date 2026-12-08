@@ -12,7 +12,7 @@
 //   https://<host>/<path>?<query>, for hosts in ALLOWED_HOSTS only. It
 //   forwards User-Agent and Accept and returns the status, content type and
 //   body. It is not a general proxy.
-// scheduled: POSTs to the Pages deploy hook, so the site is rebuilt and
+// scheduled: POSTs to the site Worker's deploy hook, so the site is rebuilt and
 //   scraped twice a day (see wrangler.toml).
 //
 // Secrets, set with `wrangler secret put`: RELAY_TOKEN, DEPLOY_HOOK_URL.

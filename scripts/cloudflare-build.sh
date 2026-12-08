@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
-# Cloudflare Pages build command. Pages runs it on every push to main and when
-# the relay Worker's schedule calls the deploy hook.
+# Build command for the site Worker (wrangler.jsonc) in Workers Builds. It runs
+# on every push and when the relay Worker's schedule calls the deploy hook.
+# Workers Builds then deploys dist/ with `npx wrangler deploy`.
 #
 # 1. Restores the last pushed timetables from the `data` branch, so a failed
 #    scrape still publishes sessions, marked stale.
-# 2. Scrapes. Set SWIMTIMES_RELAY_URL and SWIMTIMES_RELAY_TOKEN in the Pages
-#    project to fetch through workers/relay; Everyone Active refuses GitHub's
-#    runners and may refuse Pages' build machines. A failed scrape doesn't
+# 2. Scrapes. Set SWIMTIMES_RELAY_URL and SWIMTIMES_RELAY_TOKEN as build
+#    variables to fetch through workers/relay; Everyone Active refuses GitHub's
+#    runners and may refuse Cloudflare's build machines. A failed scrape doesn't
 #    stop the build.
 # 3. Builds the site into dist/.
 set -euo pipefail
