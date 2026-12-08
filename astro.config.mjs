@@ -6,6 +6,6 @@ export default defineConfig({
   publicDir: "./site/public",
   outDir: "./dist",
   trailingSlash: "always",
-  // GitHub Pages serves a project site under /<repository>/; the deploy workflow sets SWIMTIMES_BASE.
+  // Set SWIMTIMES_BASE to serve the site under a sub-path, such as /swimtimes.
   base: process.env.SWIMTIMES_BASE ?? "/",
 });

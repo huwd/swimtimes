@@ -27,19 +27,38 @@ direnv allow     # or: devenv shell
 
 ## Publishing
 
-The Pages workflow in `.github/workflows/pages.yml` scrapes every venue, builds the site and publishes it to GitHub Pages. It runs on every push to `main`, at 05:17 and 15:17 UTC each day, and when started by hand from the Actions tab.
+The site is published on Cloudflare Pages. The Pages project `swimtimes` builds from this repository with `scripts/cloudflare-build.sh`, which:
 
-Everyone Active refuses requests from GitHub's servers with HTTP 403, so the workflow's own scrape fails for now. Each run first restores the timetables from the `data` branch, and when the scrape fails the site shows those sessions, marked with the time they were last scraped. To update them, scrape on your own machine and push the result, which also starts a deploy:
+1. restores the last pushed timetables from the `data` branch
+2. scrapes every venue
+3. builds the site into `dist/`
+
+Pages builds on every push to `main`. The relay Worker in `workers/relay/` also starts a build at 05:17 and 15:17 UTC each day by calling a Pages deploy hook.
+
+Everyone Active refuses requests from GitHub's runners with HTTP 403, and probably from other cloud build machines, so the build scrapes through the relay Worker, whose requests it accepts. The Pages project sets `SWIMTIMES_RELAY_URL` and `SWIMTIMES_RELAY_TOKEN` for this. Without them, `npm run scrape` fetches directly, as it does on your own machine.
+
+If a venue's scrape fails, the site shows its sessions from the `data` branch, marked with the time they were last scraped. To update that branch, scrape on your own machine and push the result:
 
 ```sh
 npm run scrape
 scripts/push-data.sh
-gh workflow run pages.yml
 ```
 
 `push-data.sh` only touches the `data` branch. A venue with no data on that branch and no successful scrape is published with no timetable.
 
-Pages serves the site under `/swimtimes/`. To build for that path locally, set `SWIMTIMES_BASE=/swimtimes` before `npm run build`.
+### The relay Worker
+
+The relay fetches only from hosts listed in `ALLOWED_HOSTS` in `workers/relay/src/index.ts`, and only for requests that carry its token. Every request it makes carries a `CF-Worker` header naming the Cloudflare account's workers.dev subdomain, so operators can see where it comes from. If an operator blocks it, don't work around the block: the site falls back to the `data` branch.
+
+To deploy it, run these from `workers/relay/` in the devenv shell, which provides `wrangler`:
+
+```sh
+wrangler deploy
+wrangler secret put RELAY_TOKEN       # the same value as SWIMTIMES_RELAY_TOKEN in Pages
+wrangler secret put DEPLOY_HOOK_URL   # from the Pages project's deploy hooks
+```
+
+The site can be built for a sub-path by setting `SWIMTIMES_BASE`, for example `SWIMTIMES_BASE=/swimtimes`, before `npm run build`.
 
 ## Layout
 
@@ -51,7 +70,8 @@ Pages serves the site under `/swimtimes/`. To build for that path locally, set `
 | `site/` | The Astro site: pages, components, browser scripts and styles |
 | `data/venues/` | Hand-maintained venue config |
 | `fixtures/` | Saved operator responses for tests, with replay manifests |
-| `.github/` | CI, the Pages deploy and Dependabot. `actions.lock` pins every action to a commit; `gh actions-lock` updates it. |
+| `workers/relay/` | Cloudflare Worker that relays scraper requests and schedules rebuilds |
+| `.github/` | CI and Dependabot. `actions.lock` pins every action to a commit; `gh actions-lock` updates it. |
 | `docs/adapters/` | What each operator publishes and how its adapter reads it |
 
 The readable week in `src/core/__tests__/__snapshots__/flitwick-week-2026-12-07.txt` shows the normalised output for one venue. Review it when classification or slot joining changes.
