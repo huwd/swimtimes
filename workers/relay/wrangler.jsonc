@@ -1,0 +1,15 @@
+// Relay and rebuild schedule for the site; see src/index.ts.
+// Deploy with `wrangler deploy` from this directory. This file must be
+// wrangler.jsonc: wrangler looks for that name in every parent directory
+// before it looks for wrangler.toml, so a .toml here would lose to the
+// site's wrangler.jsonc at the repository root.
+{
+  "name": "swimtimes-relay",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "triggers": {
+    // Rebuilds the site, scraping fresh timetables, at 05:17 and 15:17 UTC.
+    "crons": ["17 5,15 * * *"]
+  }
+}
