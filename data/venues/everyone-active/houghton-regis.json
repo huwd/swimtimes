@@ -294,9 +294,9 @@
   },
   "layout": {
     "planBearingDeg": 45,
-    "bearingChecked": false,
+    "bearingChecked": true,
     "source": "planning",
-    "note": "Pool positions measured from the ground floor plan of CB/21/05575/REG3 (drawing 15060-DB3-B01-00-DR-A-20000 rev C), using pool sizes from the venue's facts. The bearing is read from the plan's north arrow only, because the new building isn't in OpenStreetMap yet, so there's no outline to check it against or draw.",
+    "note": "Pool positions measured from the ground floor plan of CB/21/05575/REG3 (drawing 15060-DB3-B01-00-DR-A-20000 rev C), using pool sizes from the venue's facts. The bearing is read from the plan's north arrow and confirmed by a ground survey on 9 December 2026. The new building isn't in OpenStreetMap yet, so there's no outline to draw.",
     "anchor": {
       "plan": [
         0,
