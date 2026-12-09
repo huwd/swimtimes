@@ -98,7 +98,7 @@ function update() {
   saveUrl();
   const when = at();
   const runningHeading = chosen ? `On at ${when.time}` : "On now";
-  const startingHeading = chosen ? `Starting after ${when.time}` : "Starting soon";
+  const startingHeading = chosen ? `Starting not long after ${when.time}` : "Starting soon";
   daySelect.value = when.date;
   timeInput.value = when.time;
 
