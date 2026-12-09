@@ -97,6 +97,8 @@ const addDay = (date: string) => new Date(Date.parse(`${date}T12:00:00Z`) + 86_4
 function update() {
   saveUrl();
   const when = at();
+  const runningHeading = chosen ? `On at ${when.time}` : "On now";
+  const startingHeading = chosen ? `Starting after ${when.time}` : "Starting soon";
   daySelect.value = when.date;
   timeInput.value = when.time;
 
@@ -117,10 +119,10 @@ function update() {
       ),
       freshnessNotice(v),
       on.running.length
-        ? el("div", {}, el("h3", {}, "On now"), el("ul", { class: "sessions" }, ...on.running.map((r) => sessionItem(r.session, runningLabel(r.minutesLeft)))))
+        ? el("div", {}, el("h3", {}, runningHeading), el("ul", { class: "sessions" }, ...on.running.map((r) => sessionItem(r.session, runningLabel(r.minutesLeft)))))
         : null,
       on.starting.length
-        ? el("div", {}, el("h3", {}, "Starting soon"), el("ul", { class: "sessions" }, ...on.starting.map((r) => sessionItem(r.session, startingLabel(r.minutesUntil)))))
+        ? el("div", {}, el("h3", {}, startingHeading), el("ul", { class: "sessions" }, ...on.starting.map((r) => sessionItem(r.session, startingLabel(r.minutesUntil)))))
         : null,
       !on.running.length && !on.starting.length
         ? el("p", { class: "empty" }, `Nothing matching from ${when.time} for the next ${LOOK_AHEAD / 60} hours.`)
