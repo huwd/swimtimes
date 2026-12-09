@@ -2,8 +2,15 @@ import { localNow } from "../../src/core/query.ts";
 
 const root = document.querySelector<HTMLElement>("#venue-days");
 if (root) {
-  const buttons = [...root.querySelectorAll<HTMLButtonElement>("button[data-day]")];
-  const sections = [...root.querySelectorAll<HTMLElement>("section[data-date]")];
+  const today = localNow(root.dataset["timeZone"] ?? Intl.DateTimeFormat().resolvedOptions().timeZone).date;
+  let buttons = [...root.querySelectorAll<HTMLButtonElement>("button[data-day]")];
+  let sections = [...root.querySelectorAll<HTMLElement>("section[data-date]")];
+  // The page is built ahead of time, so drop the days that have passed since, unless every day has.
+  if (buttons.some((b) => b.dataset["day"]! >= today)) {
+    for (const el of [...buttons, ...sections]) if ((el.dataset["day"] ?? el.dataset["date"])! < today) el.remove();
+    buttons = buttons.filter((b) => b.isConnected);
+    sections = sections.filter((s) => s.isConnected);
+  }
   const hideBusy = root.querySelector<HTMLInputElement>("#hide-busy")!;
 
   const show = (date: string) => {
@@ -22,7 +29,7 @@ if (root) {
   // Browsers can restore the checkbox state on reload without firing "change".
   applyHideBusy();
 
-  const wanted = new URLSearchParams(location.search).get("date") ?? localNow(root.dataset["timeZone"] ?? Intl.DateTimeFormat().resolvedOptions().timeZone).date;
+  const wanted = new URLSearchParams(location.search).get("date") ?? today;
   const available = buttons.map((b) => b.dataset["day"]!);
   show(available.includes(wanted) ? wanted : available.find((d) => d >= wanted) ?? available[0]!);
 }

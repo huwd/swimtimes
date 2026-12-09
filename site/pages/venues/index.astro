@@ -3,6 +3,10 @@ import Base from "../../layouts/Base.astro";
 import { loadSiteData, venuePath } from "../../lib/data.ts";
 
 const data = await loadSiteData();
+const updated = (v: (typeof data.venues)[number]) =>
+  v.lastSuccessAt
+    ? `Updated ${new Date(v.lastSuccessAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: v.timeZone })}`
+    : "No timetable yet";
 ---
 <Base title="Venues">
   <h1>Venues</h1>
@@ -10,7 +14,7 @@ const data = await loadSiteData();
     <section class="card">
       <div class="card-head">
         <h2><a href={venuePath(v.id)}>{v.name}</a></h2>
-        <span class="muted small">{v.status === "ok" ? "Up to date" : v.status === "stale" ? "Out of date" : "No timetable yet"}</span>
+        <span class="muted small">{v.status === "no-data" ? "No timetable yet" : updated(v)}</span>
       </div>
       {v.address && <p class="muted small">{v.address}</p>}
     </section>

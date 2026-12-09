@@ -53,10 +53,6 @@ export const runningLabel = (minutesLeft: number) => `${formatDuration(minutesLe
 export const startingLabel = (minutesUntil: number) => `in ${formatDuration(minutesUntil)}`;
 
 export function freshnessNotice(v: SiteVenue): HTMLElement | null {
-  if (v.status === "ok") return null;
-  if (v.status === "no-data") {
-    return el("p", { class: "notice" }, "No timetable yet for this venue.");
-  }
-  const since = v.lastSuccessAt ? new Date(v.lastSuccessAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: v.timeZone }) : "an unknown time";
-  return el("p", { class: "notice" }, `Cached data, last updated ${since}. Check with the centre before you go.`);
+  if (v.status !== "no-data") return null;
+  return el("p", { class: "notice" }, "No timetable yet for this venue.");
 }
