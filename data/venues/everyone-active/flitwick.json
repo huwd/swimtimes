@@ -282,9 +282,9 @@
   },
   "layout": {
     "planBearingDeg": 128,
-    "bearingChecked": false,
+    "bearingChecked": true,
     "source": "planning",
-    "note": "Pool positions measured from the scanned ground floor plan of CB/14/01967/REG3 (drawing 20227 G2-GA-001 rev G). The lanes run along the building's long axis, which OpenStreetMap puts at 38°, but the plan's north arrow isn't legible and the OpenStreetMap outline is a plain rectangle, so the pools may be at the other end of the building: the drawing could be rotated 180°. The plan's building is centred in the outline.",
+    "note": "Pool positions measured from the scanned ground floor plan of CB/14/01967/REG3 (drawing 20227 G2-GA-001 rev G). The lanes run along the building's long axis, which OpenStreetMap puts at 38°. The plan's north arrow isn't legible and the OpenStreetMap outline is a plain rectangle, so a ground survey on 9 December 2026 confirmed which end of the building the pools are at. The plan's building is centred in the outline.",
     "anchor": {
       "plan": [
         11.5,

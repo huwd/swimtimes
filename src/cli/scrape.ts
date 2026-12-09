@@ -20,6 +20,10 @@ Options:
   --venue <id>        Only this venue; can be repeated
   -h, --help          Show this help
 
+Environment:
+  SWIMTIMES_RELAY_URL, SWIMTIMES_RELAY_TOKEN
+                      Fetch through the relay Worker in workers/relay; set both or neither
+
 Exit code is 1 if any venue's run failed or looked suspect.`;
 
 const { values } = parseArgs({
@@ -39,7 +43,14 @@ if (values.help) {
 }
 
 const clock = values.now ? fixedClock(values.now) : systemClock;
-const http: HttpClient = values.replay ? new ReplayHttpClient(values.replay) : new FetchHttpClient();
+const relayUrl = process.env["SWIMTIMES_RELAY_URL"];
+const relayToken = process.env["SWIMTIMES_RELAY_TOKEN"];
+if (!relayUrl !== !relayToken) {
+  console.error("Set both SWIMTIMES_RELAY_URL and SWIMTIMES_RELAY_TOKEN, or neither");
+  process.exit(2);
+}
+const relay = relayUrl && relayToken ? { url: relayUrl, token: relayToken } : undefined;
+const http: HttpClient = values.replay ? new ReplayHttpClient(values.replay) : new FetchHttpClient({ relay });
 const store = new JsonFileStore(values.data);
 const sources = new Map<string, TimetableSource>([["everyone-active", new EveryoneActiveSource(http, clock)]]);
 const windowDays = Number.parseInt(values.days, 10);

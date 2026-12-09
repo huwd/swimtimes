@@ -1,0 +1,13 @@
+// The site, served as static files by a Worker. Workers Builds runs
+// scripts/cloudflare-build.sh, then `npx wrangler deploy` with this config.
+// The relay Worker has its own config in workers/relay/.
+{
+  "name": "swimtimes",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  // Deploying creates the DNS record and certificate. The huwdiprose.co.uk
+  // zone must be in the same Cloudflare account.
+  "routes": [{ "pattern": "swimtimes.huwdiprose.co.uk", "custom_domain": true }]
+}

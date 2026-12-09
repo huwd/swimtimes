@@ -26,7 +26,7 @@ TypeScript throughout, so the scrapers, the core rules and the site share one se
 | Calendar | Generated `.ics` files | Any calendar app can subscribe |
 | Venue detail extraction | Anthropic TypeScript SDK, `claude-opus-5-5`, structured outputs validated by the same Zod schema | Turns facility pages and PDFs into feature values at build time |
 | Address lookup and drive time | Nominatim (OpenStreetMap) for addresses, postcodes.io for UK postcodes, OSRM for drive times, all called from the browser | Free, no API key, works from a static site |
-| Hosting and schedule | GitHub Pages and GitHub Actions | Same place as the alert issues; no servers |
+| Hosting and schedule | A Cloudflare Worker serving static files, rebuilt on a schedule by a Worker that also relays scraper requests | Everyone Active refuses GitHub's runners but accepts requests from Workers; no servers |
 
 ## First adapters
 
